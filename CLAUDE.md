@@ -28,6 +28,9 @@ Kye, a dad who is learning to get the most out of Claude. Often uses voice-to-te
 | `neighborhoods-tokyo.md` | Landmarks, flows, tips per Tokyo area | Swapping plans, filling a gap, building the guide |
 | `neighborhoods-osaka-kyoto.md` | Same, for Osaka and Nara | Same |
 | `outputs/guidebook-link.md` | Link to the live guidebook artifact | Before reading, editing, or rebuilding the guide |
+| `guide/` | Guide 2.0 source (data, code, styles) and its build script | Changing the guide 2.0 |
 
 ## The guidebook
-The live published artifact is the only current version. `outputs/guidebook-link.md` has the link. There is no HTML copy in this repo on purpose.
+The live published artifact is the only current version. `outputs/guidebook-link.md` has the link. There is no built HTML copy in this repo on purpose.
+
+Guide 2.0 is built from source in `guide/` (`guide/README.md` says how). Edit the source, rebuild, then republish. Trip facts still live in the files above; `guide/src/data.json` holds only what the guide shows (day cards, swaps, Near me spots, Recharge stops).

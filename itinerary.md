@@ -7,7 +7,7 @@ Decisions and rules live in decisions.md. Neighborhood detail lives in neighborh
 | Apr 5 | IAD | Evening departure | decided |
 | Apr 6 | Tokyo | Land at Narita, Skyliner to Keisei Ueno (~41–45 min). Conbini dinner. | decided |
 | Apr 7 | East Tokyo | Asakusa guided walk → Ueno Park picnic → Akihabara | draft |
-| Apr 8 | Harajuku | Takeshita early, Cat Street, Omotesando; optional Arigato Kawaii tour | draft |
+| Apr 8 | Harajuku → Ginza | Takeshita early, Cat Street, Omotesando; optional Arigato Kawaii tour; one act of kabuki at Kabukiza late afternoon | draft |
 | Apr 9 | Shibuya | Full-immersion day; Ginza Line direct home (~30 min) | draft |
 | Apr 10 | Yanaka → Ikebukuro | Yanaka morning (walkable); Ikebukuro afternoon | decided |
 | Apr 11 | Tokyo → Osaka | Shinkansen, check in, guided food tour in the evening | draft |
@@ -20,7 +20,7 @@ Decisions and rules live in decisions.md. Neighborhood detail lives in neighborh
 
 **Apr 7 East Tokyo.** Ueno–Asakusa ~5 min, Ueno–Akihabara ~5–8 min. All home turf now. Morning: Asakusa budget guided walk. Midday: Ueno Park rest, Ameyoko snacks. Afternoon: Akihabara (Radio Kaikan → Super Potato → Mandarake; skip the Akihabara Animate if Ikebukuro is on). Drop a stop if energy is low.
 
-**Apr 8 Harajuku.** Leave Ueno ~9:30 to hit Takeshita before ~11am. Then Laforet → Cat Street → Omotesando (Tokyu Plaza) → optional Meiji Shrine. Yamanote home ~30 min. Leave by ~4pm.
+**Apr 8 Harajuku → Ginza.** Leave Ueno ~9:30 to hit Takeshita before ~11am. Then Laforet → Cat Street → Omotesando (Tokyu Plaza) → optional Meiji Shrine. Leave Omotesando ~3:30 on the Ginza Line to Ginza (~12 min) for one act at Kabukiza (~1 hr, 4th-floor single-act seats, English earphone guide). Ginza Line home to Ueno (~12 min). Home ~6:30pm. If everyone's tired, skip it: Ginza Line runs straight home.
 
 **Apr 9 Shibuya.** Hachiko → Scramble → Magnet (Mugiwara Store, Mag's Park) → 109 → PARCO 6F → Shibuya Yokocho. Shibuya Sky is out.
 
@@ -37,9 +37,12 @@ Decisions and rules live in decisions.md. Neighborhood detail lives in neighborh
 **Apr 14.** Osaka Castle if everyone's fresh; otherwise slow morning and pack. Backups: Shinsaibashi, Shinsekai. Shinkansen to Tokyo, check in, early dinner.
 
 ## Stamp quest (kids)
-- **Goshuin:** buy a goshuincho at the first temple (Senso-ji, Apr 7). Pray first, then get the stamp. Cash, ¥300–500 each. Windows ~9am–4:30pm. Likely stops: Senso-ji (Apr 7), Meiji Shrine (if added), Nezu Shrine (Apr 10), Katsuo-ji (Apr 12), the shrine beside Osaka Castle (Apr 14), Todai-ji and optional Kasuga Taisha and Kofuku-ji (Apr 13), Ueno Park shrines.
+- **Goshuin:** buy a goshuincho at the first temple (Senso-ji, Apr 7). Pray first, then get the stamp. Cash, ¥300–500 each. Windows ~9am–4:30pm. Likely stops: Senso-ji (Apr 7), Meiji Shrine (if added), Nezu Shrine (Apr 10), Katsuo-ji (Apr 12), the shrine beside Osaka Castle (Apr 14), Todai-ji and optional Kasuga Taisha and Kofuku-ji (Apr 13), Ueno Park shrines. Optional bonus stops near the plan: Kanda Myōjin (by Akihabara, Apr 7) and Namba Yasaka Jinja (lion-head stage, Apr 12).
 - **Katsuo-ji stamp rally:** ¥500 admission includes a six-stamp daruma postcard.
 - **Eki stampu:** free station stamps, one small notebook per kid. Not every station has one; treat as a bonus. Best bets: Tokyo, Ueno, Ikebukuro, Shin-Osaka, Osaka-Namba, Kintetsu-Nara.
+
+## Recharge stops
+Each day in the guide has a Recharge stop (a place to sit, a cold snack, one small fun thing) for the last stretch home. They live in `guide/src/data.json` (`rest` on each day); the Near me tab lists more rest spots.
 
 ## Effective activity days
 First real day is Apr 7. Two Shinkansen days eat about a day each. Roughly 6.5–7 full activity days.
