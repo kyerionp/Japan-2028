@@ -4,7 +4,7 @@ Rule: every decision lives here and nowhere else. Other files point to this one.
 
 Last reconciled: 2026-11-21, against the Nov 16 guidebook and chat history (the first pass on Nov 21 missed the Nara, Katsuo-ji, and stamp decisions; now fixed).
 Guidebook status corrected and live guidebook checked against this file: 2026-12-02 (see Guidebook section). Nothing else was re-reconciled that day.
-Moved into this GitHub repo: 2026-12-11. Kabuki reversed the same day.
+Moved into this GitHub repo: 2026-12-11. Kabuki reversed the same day. Guide 2.0 decisions logged the same day (see Guidebook).
 
 ## Family
 - 4 travelers: two parents, two kids (11 and 13 in April 2028)
@@ -19,7 +19,7 @@ Moved into this GitHub repo: 2026-12-11. Kabuki reversed the same day.
 - **Apr 12 morning anchor: Katsuo-ji** (daruma temple, stamp rally). Then a mellow afternoon (Kuromon, Dotonbori). Nakazakicho is optional.
 - **Apr 14 morning: Osaka Castle** if energy allows. First thing to cut. Shinsaibashi and Shinsekai are backups.
 - Universal Studios Japan: not included.
-- **Kabuki: back in (Dec 11).** Reverses the Dec 2 drop. Day and ticket type still open (see Open items).
+- **Kabuki: back in (Dec 11), on Apr 8 late afternoon.** One act at Kabukiza (single-act seats, ~1 hr), Ginza Line from Omotesando, then Ginza Line home to Ueno. Reverses the Dec 2 drop. Ticket method still to verify (see Open items).
 
 ## Lodging
 - **Tokyo base: Ueno (park side)** — decided Nov 2026. Apartment/house, not hotel.
@@ -49,6 +49,7 @@ Moved into this GitHub repo: 2026-12-11. Kabuki reversed the same day.
 
 ## Kid side quest — DECIDED
 - Stamp collecting: goshuin (temple/shrine stamps, in a goshuincho book) and eki stampu (station stamps). Stops and etiquette are in `itinerary.md`. Never worth a detour that breaks the day.
+- Stamps are the trip's throughline (Dec 11). The guide's Near me tab leads with the nearest stamp the kids haven't collected yet.
 
 ## Phones — DECIDED
 - 2 local eSIMs (one per parent, kids tether). Keep US Verizon lines on with data roaming off. Compare providers 1–2 months out.
@@ -60,9 +61,19 @@ Moved into this GitHub repo: 2026-12-11. Kabuki reversed the same day.
 - Older versions are superseded: Sep 25 artifact, Nov 16 scrolling page.
 - Checked Dec 2: the live guide matches this file on dates, bases, Nara, Katsuo-ji, Ikebukuro on Apr 10, and lodging nights (Ueno Apr 6–10 and Apr 14, Osaka Apr 11–13). It does not say "10 nights."
 
+### Guide 2.0 — DECIDED Dec 11 (in review)
+- Upgrade approved Dec 11: works offline, a fifth tab **Near me**, a **Recharge stop** on each day, Kabuki on Apr 8. Today, Days, Stamps and Help all stay.
+- Near me: hand-picked spots sorted by distance, each with "what's inside" in plain English, picked for the kids (food, anime, manga, ninjas, culture). Top banner names the nearest uncollected stamp. No push alerts; it shows when the app is opened. Spot list lives in `guide/src/data.json`.
+- Two optional goshuin added for Near me: Kanda Myōjin (Akihabara, Apr 7) and Namba Yasaka Jinja (Namba, Apr 12).
+- The guide's source now lives in this repo (`guide/`), so changes are reviewable. The built single file is not committed.
+- Tested Dec 11: GPS can't work inside the Claude artifact (Claude blocks location and offline caching in artifacts). Near me there falls back to "pick an area". GPS and offline both work in the home-screen version (tested in a browser, not yet on an iPhone).
+- 1.0 stays live and untouched until 2.0 is approved. 2.0 review copy: see `outputs/guidebook-link.md`.
+
 ## Open items
+- [ ] Guide 2.0: Kye to pick how it goes offline (home-screen app on GitHub Pages recommended), then review, then replace 1.0
+- [ ] Repo is public (found Dec 11). Kye to decide: keep public or switch to private
 - [ ] Ikebukuro: split Pokémon Center and Mugiwara visits between Shibuya (Apr 9) and Ikebukuro (Apr 10); ask the kids which to save for Ikebukuro.
-- [ ] Kabuki: pick a Tokyo day (Apr 6–10). Suggested: a single-act ticket (hitomakumi) at Kabukiza in Ginza, about an hour, sold same day. Check the April 2028 program and whether single-act tickets are running.
+- [ ] Kabuki (Apr 8): check the April 2028 program, which act starts ~4–5pm, and how single-act tickets are sold that month (online the day before vs same day). Single-act seats still existed as of Sep 2026.
 - [ ] Ueno lodging: re-check when the Apr 2028 calendar opens
 - [ ] Meguro River sakura walk: worth a trip across town, or does Ueno Park cover it?
 - [ ] Nara extras: Kasuga Taisha and Kofuku-ji, or just Todai-ji + deer + food? (Live guide has Kasuga as optional, Kofuku-ji as a look-from-outside.)

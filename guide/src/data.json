@@ -1,0 +1,3018 @@
+{
+ "days": [
+  {
+   "d": 5,
+   "title": "Depart IAD",
+   "note": "Evening departure. Tokyo is 13 hours ahead, so we land on the 6th.",
+   "home": "Sleep on the plane. Tomorrow is just getting to Ueno.",
+   "city": "Travel",
+   "jp": "出発",
+   "status": "decided",
+   "homeBy": "Sleep on the plane",
+   "carry": [
+    "Passports ×4",
+    "Welcome Suica set up on the iPhones",
+    "Stamp books + coin pouch in a carry-on",
+    "eSIMs installed (2)"
+   ],
+   "lineVar": "--l-keisei",
+   "stops": [
+    {
+     "slot": "Evening",
+     "name": "Fly IAD → Tokyo",
+     "text": "Set up Welcome Suica Mobile on the iPhones before leaving. Stamp books and coin pouch in a carry-on.",
+     "map": null,
+     "verify": false,
+     "icon": "hikoki",
+     "sign": {
+      "jp": "出発",
+      "kana": "しゅっぱつ",
+      "ro": "Shuppatsu · departure"
+     },
+     "ride": [
+      null,
+      "Flight · ~14 hrs",
+      "IAD → Tokyo"
+     ],
+     "st": "narita",
+     "exit": null,
+     "stamp": null,
+     "fits": [],
+     "swaps": []
+    }
+   ]
+  },
+  {
+   "d": 6,
+   "title": "Land at Narita → Ueno",
+   "note": "Nothing planned on purpose. Get to the house, eat, sleep.",
+   "home": "Lights out early. Jet lag will wake everyone at 4am anyway.",
+   "city": "Tokyo",
+   "jp": "成田・上野",
+   "status": "decided",
+   "homeBy": "Lights out early",
+   "carry": [
+    "Passports ×4",
+    "Skyliner tickets",
+    "Yen and 100-yen coins"
+   ],
+   "lineVar": "--l-keisei",
+   "stops": [
+    {
+     "slot": "Arrival",
+     "name": "Skyliner to Keisei Ueno",
+     "text": "Direct from Narita, about 41–45 minutes, no transfers. Reserved seats.",
+     "map": "Keisei Ueno Station",
+     "verify": false,
+     "icon": "densha",
+     "sign": {
+      "jp": "京成上野",
+      "kana": "けいせいうえの",
+      "ro": "Keisei Ueno"
+     },
+     "ride": [
+      "keisei",
+      "~41–45 min",
+      "NRT → KS-01"
+     ],
+     "st": "keiseiueno",
+     "exit": null,
+     "stamp": null,
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "late"
+       ],
+       "n": "Landing very late",
+       "p": "A private transfer straight to the door beats wrangling bags on the last train.",
+       "h": "Book ahead; only worth it for a late landing.",
+       "icon": null,
+       "sign": null
+      },
+      {
+       "t": [
+        "closed"
+       ],
+       "n": "Flight lands at Haneda instead",
+       "m": "Haneda Airport",
+       "p": "The Skyliner doesn't apply. Take the monorail or Keikyu toward the Yamanote.",
+       "h": "Check maps for the current best route to Ueno.",
+       "icon": "hikoki",
+       "sign": {
+        "jp": "羽田空港",
+        "kana": "はねだくうこう",
+        "ro": "Haneda Kūkō"
+       }
+      }
+     ]
+    },
+    {
+     "slot": "Evening",
+     "name": "Settle in + conbini dinner",
+     "text": "Dinner and breakfast from the nearest convenience store. Pay with Suica; get yen and 100-yen coins sorted.",
+     "map": "convenience store Ueno",
+     "verify": false,
+     "icon": "onigiri",
+     "sign": {
+      "jp": "コンビニ",
+      "kana": "",
+      "ro": "konbini · convenience store"
+     },
+     "ride": [
+      null,
+      "Walk",
+      "From the house"
+     ],
+     "st": null,
+     "exit": null,
+     "stamp": null,
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "ahead"
+       ],
+       "n": "Landed early, everyone's fine",
+       "m": "Shinobazu Pond Ueno",
+       "p": "A sit-down dinner near the house, then a short stroll to Shinobazu Pond.",
+       "h": "Walk from the park-side house.",
+       "icon": null,
+       "sign": null
+      }
+     ]
+    }
+   ],
+   "rest": {
+    "sit": "The house. Shoes off, done.",
+    "snack": "Konbini ice cream: grab a few from the freezer by the register.",
+    "play": "Let the kids pick one weird konbini snack each."
+   }
+  },
+  {
+   "d": 7,
+   "title": "East Tokyo: Asakusa → Ueno → Akihabara",
+   "note": "Breaks the one-anchor rule on purpose, with permission to drop a stop. Everything is within about ten minutes of the house.",
+   "home": "Two stops back to Ueno on the Yamanote or Hibiya Line. Early dinner near the house.",
+   "city": "Tokyo",
+   "jp": "浅草・上野・秋葉原",
+   "status": "draft",
+   "homeBy": "Dinner 5–6pm",
+   "carry": [
+    "IC cards ×4 (Suica on the iPhones)",
+    "Coins and some cash",
+    "Phone hotspot on for the kids",
+    "Water",
+    "2 goshuincho + 2 stamp notebooks",
+    "Picnic blanket or bag for Ueno Park"
+   ],
+   "lineVar": "--l-ginza",
+   "stops": [
+    {
+     "slot": "Morning",
+     "name": "Asakusa walk: Kaminarimon → Senso-ji",
+     "text": "Budget or tip-based guided walk. Buy the goshuin books at Senso-ji; it's the first stamp of the trip.",
+     "map": "Senso-ji Asakusa",
+     "verify": false,
+     "icon": "chochin",
+     "sign": {
+      "jp": "浅草寺",
+      "kana": "せんそうじ",
+      "ro": "Sensō-ji"
+     },
+     "ride": [
+      "ginza",
+      "~5 min",
+      "G-16 → G-19"
+     ],
+     "st": "asakusa",
+     "exit": [
+      "雷門",
+      "かみなりもん",
+      "1 · Kaminarimon"
+     ],
+     "stamp": "goshuin",
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "late"
+       ],
+       "n": "Self-guided version",
+       "m": "Senso-ji Asakusa",
+       "p": "Skip the tour. Kaminarimon → Nakamise → Senso-ji on our own, about 45 minutes.",
+       "h": "Ginza Line, ~5 min from Ueno.",
+       "icon": null,
+       "sign": null
+      },
+      {
+       "t": [
+        "rain"
+       ],
+       "n": "Culture Center + short temple visit",
+       "m": "Asakusa Culture Tourist Information Center",
+       "p": "Senso-ji, then the free Asakusa Culture and Tourism Center across the street, and back to Ueno.",
+       "h": "The Center is directly across from Kaminarimon.",
+       "icon": "tenbo",
+       "sign": {
+        "jp": "浅草文化観光センター",
+        "kana": "あさくさぶんかかんこう",
+        "ro": "Asakusa Bunka Kankō Sentā"
+       }
+      }
+     ]
+    },
+    {
+     "slot": "Midday",
+     "name": "Ueno Park picnic + Ameyoko snacks",
+     "text": "The deliberate rest stop. Grab food at Ameyoko, sit under the cherry trees, do nothing.",
+     "map": "Ueno Park",
+     "verify": false,
+     "icon": "hanami",
+     "sign": {
+      "jp": "上野公園",
+      "kana": "うえのこうえん",
+      "ro": "Ueno Kōen"
+     },
+     "ride": [
+      "ginza",
+      "~5 min",
+      "G-19 → G-16"
+     ],
+     "st": "ueno",
+     "exit": [
+      "公園口",
+      "こうえんぐち",
+      "Park exit (JR side)"
+     ],
+     "stamp": null,
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "rain"
+       ],
+       "n": "Tokyo National Museum",
+       "m": "Tokyo National Museum Ueno",
+       "p": "Indoors, inside Ueno Park, and big enough to fill the gap.",
+       "h": "Walk from Ueno Station's park exit.",
+       "icon": "hakubutsukan",
+       "sign": {
+        "jp": "東京国立博物館",
+        "kana": "とうきょうこくりつはくぶつかん",
+        "ro": "Tōkyō Kokuritsu Hakubutsukan"
+       }
+      },
+      {
+       "t": [
+        "tired"
+       ],
+       "n": "Go home and nap",
+       "p": "We live here this week. Back to the house for an hour, then decide on Akihabara.",
+       "h": "Walk.",
+       "icon": "ie",
+       "sign": null
+      }
+     ]
+    },
+    {
+     "slot": "Afternoon",
+     "name": "Akihabara: Radio Kaikan → Super Potato → Mandarake",
+     "text": "Gachapon wall, retro games with a tiny arcade on top, eight floors of secondhand anime. Skip Animate here; Ikebukuro's is bigger.",
+     "map": "Akihabara Radio Kaikan",
+     "verify": false,
+     "icon": "gemu",
+     "sign": {
+      "jp": "秋葉原",
+      "kana": "あきはばら",
+      "ro": "Akihabara"
+     },
+     "ride": [
+      "yamanote",
+      "~4 min",
+      "JY-05 → JY-03"
+     ],
+     "st": "akihabara",
+     "exit": [
+      "電気街口",
+      "でんきがいぐち",
+      "Electric Town exit"
+     ],
+     "stamp": null,
+     "fits": [
+      "rain"
+     ],
+     "swaps": [
+      {
+       "t": [
+        "tired"
+       ],
+       "n": "Move Akihabara to another afternoon",
+       "p": "It's 5 minutes from home and costs nothing to push. Stay in the park.",
+       "h": "Any spare afternoon works.",
+       "icon": null,
+       "sign": null
+      },
+      {
+       "t": [
+        "ahead",
+        "bored"
+       ],
+       "n": "Arcade round",
+       "m": "Taito Station Akihabara",
+       "p": "Taito Station or GiGO for claw machines and rhythm games.",
+       "h": "On Chuo-dori, a few minutes' walk.",
+       "icon": "gemu",
+       "sign": {
+        "jp": "ゲームセンター",
+        "kana": "",
+        "ro": "gēmu sentā · arcade"
+       }
+      }
+     ]
+    }
+   ],
+   "rest": {
+    "sit": "Benches along Shinobazu Pond, on the way home from Akihabara.",
+    "snack": "Fruit on a stick (pineapple, melon) from the Ameyoko stalls, about ¥200–300.",
+    "play": "Swan pedal boats on Shinobazu Pond, about 30 minutes.",
+    "near": "Ueno"
+   }
+  },
+  {
+   "d": 8,
+   "title": "Harajuku: kawaii → calm",
+   "note": "Kawaii in the morning, calm by mid-afternoon, then one act of kabuki in Ginza on the way home.",
+   "home": "Ginza Line from Ginza straight to Ueno, ~12 min. Late dinner near the house or in Ginza.",
+   "city": "Tokyo",
+   "jp": "原宿・表参道",
+   "status": "draft",
+   "homeBy": "Home ~6:30pm",
+   "carry": [
+    "IC cards ×4 (Suica on the iPhones)",
+    "Coins and some cash",
+    "Phone hotspot on for the kids",
+    "Water",
+    "2 goshuincho + 2 stamp notebooks",
+    "Cash for the kabuki tickets (¥1,000–2,000 each)"
+   ],
+   "lineVar": "--l-yamanote",
+   "stops": [
+    {
+     "slot": "Morning",
+     "name": "Takeshita Street",
+     "text": "Crepes and kawaii shops before about 11am. Optional: Arigato's Kawaii Food Tour covers this ground with a guide (book ahead).",
+     "map": "Takeshita Street Harajuku",
+     "verify": false,
+     "icon": "kaimono",
+     "sign": {
+      "jp": "竹下通り",
+      "kana": "たけしたどおり",
+      "ro": "Takeshita-dōri"
+     },
+     "ride": [
+      "yamanote",
+      "~30 min",
+      "JY-05 → JY-19"
+     ],
+     "st": "harajuku",
+     "exit": [
+      "竹下口",
+      "たけしたぐち",
+      "Takeshita exit"
+     ],
+     "stamp": null,
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "late"
+       ],
+       "n": "Start at Cat Street instead",
+       "m": "Cat Street Harajuku",
+       "p": "If Takeshita is already shoulder-to-shoulder, skip it and go straight to the calmer backstreets.",
+       "h": "Short walk from Harajuku Station.",
+       "icon": null,
+       "sign": null
+      }
+     ]
+    },
+    {
+     "slot": "Late morning",
+     "name": "Laforet → Ura-Harajuku / Cat Street",
+     "text": "Alternative labels at Laforet, then streetwear, sneakers, vintage and cafes on the calm side.",
+     "map": "Cat Street Harajuku",
+     "verify": false,
+     "icon": "kaimono",
+     "sign": {
+      "jp": "キャットストリート",
+      "kana": "",
+      "ro": "Kyatto Sutorīto · Cat Street"
+     },
+     "ride": [
+      null,
+      "Walk",
+      "~10 min"
+     ],
+     "st": null,
+     "exit": null,
+     "stamp": null,
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "rain"
+       ],
+       "n": "Indoor route",
+       "m": "Laforet Harajuku",
+       "p": "Laforet, then Tokyu Plaza Omotesando. Both indoors, a block apart.",
+       "h": "Meiji-dori and Omotesando corner.",
+       "icon": "kaimono",
+       "sign": {
+        "jp": "ラフォーレ",
+        "kana": "",
+        "ro": "Rafōre · Laforet"
+       }
+      },
+      {
+       "t": [
+        "tired"
+       ],
+       "n": "Cafe break on Cat Street",
+       "m": "Cat Street Harajuku",
+       "p": "Sit down and let the kids browse one shop at a time.",
+       "h": "Right there.",
+       "icon": null,
+       "sign": null
+      }
+     ]
+    },
+    {
+     "slot": "Afternoon",
+     "name": "Omotesando + Tokyu Plaza",
+     "text": "Tree-lined and unhurried. The mirrored entrance is the photo, the rooftop terrace the rest stop.",
+     "map": "Tokyu Plaza Omotesando",
+     "verify": false,
+     "icon": "kaimono",
+     "sign": {
+      "jp": "表参道",
+      "kana": "おもてさんどう",
+      "ro": "Omotesandō"
+     },
+     "ride": [
+      null,
+      "Walk",
+      "~5 min"
+     ],
+     "st": "omotesando",
+     "exit": null,
+     "stamp": null,
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "ahead"
+       ],
+       "n": "Meiji Shrine",
+       "m": "Meiji Jingu",
+       "p": "A forest approach that mutes the city, and a goshuin stop.",
+       "h": "One minute from Harajuku Station.",
+       "icon": "torii",
+       "sign": {
+        "jp": "明治神宮",
+        "kana": "めいじじんぐう",
+        "ro": "Meiji Jingū"
+       }
+      },
+      {
+       "t": [
+        "tired"
+       ],
+       "n": "Head home early",
+       "m": "Omotesando Station",
+       "p": "Ginza Line from Omotesando runs direct to Ueno.",
+       "h": "Omotesando Station, ~30 min.",
+       "icon": "ie",
+       "sign": null
+      }
+     ]
+    },
+    {
+     "slot": "Late afternoon",
+     "name": "Kabuki: one act at Kabukiza",
+     "text": "Single-act seats (hitomakumi, 一幕見) on the 4th floor: about an hour, unreserved. Pick an act that starts around 4–5pm and rent the English earphone guide. Check the April program and how single-act tickets are sold that month.",
+     "map": "Kabukiza Theatre Ginza",
+     "verify": true,
+     "icon": "chochin",
+     "sign": {
+      "jp": "歌舞伎座",
+      "kana": "かぶきざ",
+      "ro": "Kabuki-za"
+     },
+     "ride": [
+      "ginza",
+      "~12 min",
+      "G-02 → G-09"
+     ],
+     "st": "ginza",
+     "exit": null,
+     "stamp": null,
+     "fits": [
+      "rain"
+     ],
+     "swaps": [
+      {
+       "t": [
+        "tired"
+       ],
+       "n": "Skip it, go home",
+       "p": "Ginza Line from Omotesando runs straight to Ueno (~25 min). Try a single act another afternoon; Ginza is 12 min from home.",
+       "h": "Ginza Line G-02 → G-16.",
+       "icon": "ie",
+       "sign": null
+      },
+      {
+       "t": [
+        "closed",
+        "late"
+       ],
+       "n": "Kabukiza rooftop garden + gallery",
+       "m": "Kabukiza Tower rooftop garden",
+       "p": "No seats left? The free rooftop garden on the 5th floor has a view down onto the theatre roof, and the shop sells kabuki-face stickers and snacks.",
+       "h": "Same building, take the escalator up from the basement.",
+       "icon": "tenbo",
+       "sign": {
+        "jp": "屋上庭園",
+        "kana": "おくじょうていえん",
+        "ro": "Okujō teien · rooftop garden"
+       }
+      }
+     ]
+    }
+   ],
+   "rest": {
+    "sit": "Omohara Forest, the free rooftop terrace on Tokyu Plaza Omotesando. Or the Kabukiza rooftop garden before the show.",
+    "snack": "A Harajuku crepe on Takeshita Street.",
+    "play": "Kiddy Land: five floors of character toys (Ghibli, Pokémon, Sanrio).",
+    "near": "Harajuku"
+   }
+  },
+  {
+   "d": 9,
+   "title": "Shibuya: full immersion",
+   "note": "A named, ordered route so Shibuya isn't a wall of buildings. Sunday, so expect crowds.",
+   "home": "Ginza Line direct to Ueno, ~30 min. The longest ride home of the week.",
+   "city": "Tokyo",
+   "jp": "渋谷",
+   "status": "draft",
+   "homeBy": "Dinner 5–6pm",
+   "carry": [
+    "IC cards ×4 (Suica on the iPhones)",
+    "Coins and some cash",
+    "Phone hotspot on for the kids",
+    "Water",
+    "Pokémon / shopping budget agreed"
+   ],
+   "lineVar": "--l-ginza",
+   "stops": [
+    {
+     "slot": "Morning",
+     "name": "Hachiko → Scramble Crossing",
+     "text": "Find the bronze dog, then cross the Scramble more than once.",
+     "map": "Hachiko Statue Shibuya",
+     "verify": false,
+     "icon": "tenbo",
+     "sign": {
+      "jp": "ハチ公",
+      "kana": "はちこう",
+      "ro": "Hachikō"
+     },
+     "ride": [
+      "ginza",
+      "~30 min",
+      "G-16 → G-01"
+     ],
+     "st": "shibuya",
+     "exit": [
+      "ハチ公口",
+      "はちこうぐち",
+      "Hachikō exit"
+     ],
+     "stamp": null,
+     "fits": [],
+     "swaps": []
+    },
+    {
+     "slot": "Late morning",
+     "name": "Magnet by Shibuya 109 → Shibuya 109",
+     "text": "Mugiwara Store and the free Mag's Park rooftop over the crossing, then teen fashion in the silver tower.",
+     "map": "Magnet by Shibuya109",
+     "verify": false,
+     "icon": "kaimono",
+     "sign": {
+      "jp": "渋谷109",
+      "kana": "しぶやいちまるきゅう",
+      "ro": "Shibuya Ichimarukyū"
+     },
+     "ride": [
+      null,
+      "Walk",
+      "~3 min"
+     ],
+     "st": null,
+     "exit": null,
+     "stamp": null,
+     "fits": [
+      "rain"
+     ],
+     "swaps": [
+      {
+       "t": [
+        "rain"
+       ],
+       "n": "Skip the rooftop, stay inside",
+       "m": "Shibuya 109",
+       "p": "Magnet's shops, 109 and PARCO are all indoors. Only Mag's Park is outside.",
+       "h": "All within a few minutes' walk.",
+       "icon": null,
+       "sign": null
+      }
+     ]
+    },
+    {
+     "slot": "Afternoon",
+     "name": "PARCO 6F → Shibuya Yokocho",
+     "text": "Nintendo TOKYO, Pokémon Center, Jump Shop and Capcom Store, then the regional food alley under Miyashita Park.",
+     "map": "Shibuya PARCO",
+     "verify": false,
+     "icon": "gemu",
+     "sign": {
+      "jp": "渋谷パルコ",
+      "kana": "しぶや",
+      "ro": "Shibuya Paruko"
+     },
+     "ride": [
+      null,
+      "Walk",
+      "~5 min"
+     ],
+     "st": null,
+     "exit": null,
+     "stamp": null,
+     "fits": [
+      "rain"
+     ],
+     "swaps": [
+      {
+       "t": [
+        "tired"
+       ],
+       "n": "PARCO only, then home",
+       "m": "Shibuya PARCO",
+       "p": "Do the 6th floor and call it. The Ginza Line starts at Shibuya, so we'll get seats.",
+       "h": "Shibuya Station, ~30 min to Ueno.",
+       "icon": null,
+       "sign": null
+      },
+      {
+       "t": [
+        "bored"
+       ],
+       "n": "Save Pokémon for Ikebukuro",
+       "p": "If the kids would rather see the bigger Pokémon Center tomorrow, skip it here.",
+       "h": "Decide with them.",
+       "icon": null,
+       "sign": null
+      }
+     ]
+    }
+   ],
+   "rest": {
+    "sit": "The lawn on Miyashita Park's rooftop, right by Shibuya Yokocho.",
+    "snack": "Soft-serve or a cold drink from a vending machine in the park.",
+    "play": "Nintendo TOKYO in PARCO 6F has games you can try. Then Shibuya is the Ginza Line's first stop, so everyone gets a seat home.",
+    "near": "Shibuya"
+   }
+  },
+  {
+   "d": 10,
+   "title": "Yanaka morning → Ikebukuro afternoon",
+   "note": "A calm morning next door, then the anime payoff. Monday keeps Sunshine City quieter.",
+   "home": "Yamanote direct to Ueno, ~16 min. Leave by 4:30.",
+   "city": "Tokyo",
+   "jp": "谷中・池袋",
+   "status": "decided",
+   "homeBy": "Home by ~4:30",
+   "carry": [
+    "IC cards ×4 (Suica on the iPhones)",
+    "Coins and some cash",
+    "Phone hotspot on for the kids",
+    "Water",
+    "2 goshuincho + 2 stamp notebooks",
+    "100-yen coins for gashapon"
+   ],
+   "lineVar": "--l-yamanote",
+   "stops": [
+    {
+     "slot": "Morning",
+     "name": "Nezu Shrine",
+     "text": "Torii tunnel and koi ponds. Goshuin stop. Walkable from Ueno's park side.",
+     "map": "Nezu Shrine",
+     "verify": false,
+     "icon": "torii",
+     "sign": {
+      "jp": "根津神社",
+      "kana": "ねづじんじゃ",
+      "ro": "Nezu Jinja"
+     },
+     "ride": [
+      null,
+      "Walk from home",
+      "~20 min"
+     ],
+     "st": null,
+     "exit": null,
+     "stamp": "goshuin",
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "rain"
+       ],
+       "n": "Short shrine visit, then straight to Ikebukuro",
+       "m": "Nezu Shrine",
+       "p": "Ikebukuro is mostly indoors, so it's the rain plan anyway.",
+       "h": "Nezu or Nippori → Ikebukuro.",
+       "icon": null,
+       "sign": null
+      }
+     ]
+    },
+    {
+     "slot": "Late morning",
+     "name": "Yanaka Ginza + cat hunt",
+     "text": "Lanterned shopping street, street snacks, resident cats and seven lucky-cat statues. Yuyake Dandan stairs at the top.",
+     "map": "Yanaka Ginza",
+     "verify": false,
+     "icon": "neko",
+     "sign": {
+      "jp": "谷中銀座",
+      "kana": "やなかぎんざ",
+      "ro": "Yanaka Ginza"
+     },
+     "ride": [
+      null,
+      "Walk",
+      "~15 min, or JY-07"
+     ],
+     "st": "nippori",
+     "exit": [
+      "西口",
+      "にしぐち",
+      "West exit"
+     ],
+     "stamp": null,
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "tired"
+       ],
+       "n": "Yanaka Ginza only",
+       "m": "Yanaka Ginza",
+       "p": "Snacks on the street, skip the cemetery walk and cat hunt.",
+       "h": "Ends at Nippori Station.",
+       "icon": "neko",
+       "sign": {
+        "jp": "谷中銀座",
+        "kana": "やなかぎんざ",
+        "ro": "Yanaka Ginza"
+       }
+      }
+     ]
+    },
+    {
+     "slot": "Afternoon",
+     "name": "Ikebukuro: Animate → Sunshine City",
+     "text": "World's largest anime shop, then Pokémon Center Mega Tokyo, the Gashapon Department Store and a Mugiwara Store. Arcades on Sunshine 60-dori. Otome Road is a walk-through only.",
+     "map": "Animate Ikebukuro",
+     "verify": false,
+     "icon": "gemu",
+     "sign": {
+      "jp": "池袋",
+      "kana": "いけぶくろ",
+      "ro": "Ikebukuro"
+     },
+     "ride": [
+      "yamanote",
+      "~12 min",
+      "JY-07 → JY-13"
+     ],
+     "st": "ikebukuro",
+     "exit": [
+      "東口",
+      "ひがしぐち",
+      "East exit"
+     ],
+     "stamp": "eki",
+     "fits": [
+      "rain"
+     ],
+     "swaps": [
+      {
+       "t": [
+        "late"
+       ],
+       "n": "Sunshine City only",
+       "m": "Sunshine City Ikebukuro",
+       "p": "Skip Animate's upper floors; Pokémon Center and gashapon are the must-dos.",
+       "h": "~8 min walk from the East Exit.",
+       "icon": "gemu",
+       "sign": {
+        "jp": "サンシャインシティ",
+        "kana": "",
+        "ro": "Sanshain Shiti"
+       }
+      },
+      {
+       "t": [
+        "bored"
+       ],
+       "n": "Sunshine aquarium",
+       "m": "Sunshine Aquarium Ikebukuro",
+       "p": "A non-shopping break on a neighboring rooftop.",
+       "h": "Inside the Sunshine City complex.",
+       "icon": "kawa",
+       "sign": {
+        "jp": "サンシャイン水族館",
+        "kana": "すいぞくかん",
+        "ro": "Sanshain Suizokukan"
+       }
+      },
+      {
+       "t": [
+        "tired"
+       ],
+       "n": "Skip Ikebukuro, walk home",
+       "p": "Yanaka to Ueno is a walk. Ikebukuro is 16 minutes away any other day.",
+       "h": "Walk back through the park.",
+       "icon": "ie",
+       "sign": null
+      }
+     ]
+    }
+   ],
+   "rest": {
+    "sit": "Indoor benches in Sunshine City (good if it's raining).",
+    "snack": "Dessert stalls inside Namja Town, Sunshine City's indoor theme park.",
+    "play": "Gashapon Department Store: thousands of capsule machines. Bring 100-yen coins.",
+    "near": "Ikebukuro"
+   }
+  },
+  {
+   "d": 11,
+   "title": "Shinkansen to Osaka + food tour",
+   "note": "Tokyo Station is ~7 min from Ueno. Check in at Dotonbori, then the guided food tour.",
+   "home": "Lights come on at sunset. Enjoy the neon, skip the 8–10pm crush.",
+   "city": "Osaka",
+   "jp": "新幹線・道頓堀",
+   "status": "decided",
+   "homeBy": "Food tour, evening",
+   "carry": [
+    "Shinkansen tickets",
+    "All luggage",
+    "IC cards ×4",
+    "Snacks for the train",
+    "2 goshuincho + 2 stamp notebooks (station stamps today)"
+   ],
+   "lineVar": "--l-midosuji",
+   "stops": [
+    {
+     "slot": "Morning",
+     "name": "Shinkansen: Tokyo → Shin-Osaka",
+     "text": "About 2.5–3 hours. IC cards don't cover it: tickets, smartEX or JR Pass.",
+     "map": "Tokyo Station",
+     "verify": false,
+     "icon": "densha",
+     "sign": {
+      "jp": "東京駅",
+      "kana": "とうきょうえき",
+      "ro": "Tōkyō-eki"
+     },
+     "ride": [
+      "yamanote",
+      "~7 min",
+      "JY-05 → JY-01"
+     ],
+     "st": "tokyo",
+     "exit": [
+      "新幹線のりかえ口",
+      "しんかんせんのりかえぐち",
+      "Shinkansen gates"
+     ],
+     "stamp": "eki",
+     "fits": [],
+     "swaps": []
+    },
+    {
+     "slot": "Afternoon",
+     "name": "Check in at Dotonbori",
+     "text": "Drop bags. Hozenji Yokocho is a 10-minute wander if anyone has energy.",
+     "map": "Hozenji Yokocho",
+     "verify": false,
+     "icon": "ie",
+     "sign": {
+      "jp": "道頓堀",
+      "kana": "どうとんぼり",
+      "ro": "Dōtonbori"
+     },
+     "ride": [
+      "midosuji",
+      "~15 min",
+      "M-13 → M-20"
+     ],
+     "st": "namba",
+     "exit": null,
+     "stamp": "eki",
+     "fits": [],
+     "swaps": []
+    },
+    {
+     "slot": "Evening",
+     "name": "Guided food tour",
+     "text": "Absolute Osaka Food Tour or Hungry Osaka Tours. Avoid anything titled nightlife, backstreet or bar crawl.",
+     "map": "Dotonbori Osaka",
+     "verify": false,
+     "icon": "onigiri",
+     "sign": {
+      "jp": "食べ歩き",
+      "kana": "たべあるき",
+      "ro": "tabearuki · food walk"
+     },
+     "ride": [
+      null,
+      "Walk",
+      "Meet the guide"
+     ],
+     "st": null,
+     "exit": null,
+     "stamp": null,
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "tired"
+       ],
+       "n": "Ebisu Bridge + Glico sign, then bed",
+       "m": "Ebisubashi Glico sign Dotonbori",
+       "p": "If the tour isn't booked or the day ran long: snacks on the canal and the classic view.",
+       "h": "Walk from the base.",
+       "icon": "kawa",
+       "sign": {
+        "jp": "戎橋",
+        "kana": "えびすばし",
+        "ro": "Ebisu-bashi"
+       }
+      }
+     ]
+    }
+   ],
+   "rest": {
+    "sit": "The Shinkansen seat. Two and a half hours of rest built in.",
+    "snack": "Ekiben and an ice from the Tokyo Station shops before boarding. In Osaka: takoyaki on the canal.",
+    "play": "Tokyo Station's Character Street (Pokémon, Jump, Ghibli shops) if there's time before the train. Tonight: the Tombori River Walk lights.",
+    "near": "Tokyo Station"
+   }
+  },
+  {
+   "d": 12,
+   "title": "Katsuo-ji daruma temple + mellow afternoon",
+   "note": "Be on the Midosuji Line early so we reach the temple soon after it opens. Nothing scheduled after Kuromon.",
+   "home": "Slow Dotonbori afternoon. Early dinner a block off the canal.",
+   "city": "Osaka",
+   "jp": "勝尾寺・黒門市場",
+   "status": "decided",
+   "homeBy": "Dinner 5–6pm",
+   "carry": [
+    "IC cards ×4 (Suica on the iPhones)",
+    "Coins and some cash",
+    "Phone hotspot on for the kids",
+    "Water",
+    "2 goshuincho + 2 stamp notebooks",
+    "Bus fare (coins)",
+    "Good shoes: steep temple path"
+   ],
+   "lineVar": "--l-midosuji",
+   "stops": [
+    {
+     "slot": "Morning",
+     "name": "Katsuo-ji six-stamp daruma rally",
+     "text": "Midosuji Line from Namba to Minoh-Kayano, then the bus (~20 min). ¥500 admission includes the stamp postcard; goshuin by the main hall.",
+     "map": "Katsuoji Temple Minoh",
+     "verify": true,
+     "icon": "daruma",
+     "sign": {
+      "jp": "勝尾寺",
+      "kana": "かつおうじ",
+      "ro": "Katsuō-ji"
+     },
+     "ride": [
+      "midosuji",
+      "~35 min + bus ~20",
+      "M-20 → Minoh-Kayano"
+     ],
+     "st": "minohkayano",
+     "exit": [
+      "バスのりば",
+      "",
+      "Bus stop"
+     ],
+     "stamp": "goshuin",
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "rain"
+       ],
+       "n": "Kuromon morning + covered arcades",
+       "m": "Kuromon Market Osaka",
+       "p": "Katsuo-ji is a steep outdoor path. Swap in Kuromon early, then Shinsaibashi-suji, all under a roof.",
+       "h": "Walk from Dotonbori.",
+       "icon": "onigiri",
+       "sign": {
+        "jp": "黒門市場",
+        "kana": "くろもんいちば",
+        "ro": "Kuromon Ichiba"
+       }
+      },
+      {
+       "t": [
+        "late"
+       ],
+       "n": "Go anyway, cut the afternoon",
+       "m": "Katsuoji Temple Minoh",
+       "p": "Last entry is around 4:30pm, so a late start still works. Drop Nakazakicho.",
+       "h": "Same route.",
+       "icon": null,
+       "sign": null
+      }
+     ]
+    },
+    {
+     "slot": "Afternoon",
+     "name": "Kuromon Market grazing",
+     "text": "Wagyu skewers, scallops, tuna, seasonal uni. Stalls wind down by late afternoon.",
+     "map": "Kuromon Market Osaka",
+     "verify": false,
+     "icon": "onigiri",
+     "sign": {
+      "jp": "黒門市場",
+      "kana": "くろもんいちば",
+      "ro": "Kuromon Ichiba"
+     },
+     "ride": [
+      null,
+      "Walk",
+      "~10 min from Dotonbori"
+     ],
+     "st": null,
+     "exit": null,
+     "stamp": null,
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "closed"
+       ],
+       "n": "Shinsekai Market Street",
+       "m": "Shinsekai Osaka",
+       "p": "A smaller, retro Kuromon. Daytime only.",
+       "h": "Near Ebisucho Station, exit 3.",
+       "icon": "onigiri",
+       "sign": {
+        "jp": "新世界市場",
+        "kana": "しんせかいいちば",
+        "ro": "Shinsekai Ichiba"
+       }
+      },
+      {
+       "t": [
+        "ahead"
+       ],
+       "n": "Nakazakicho",
+       "m": "Nakazakicho Osaka",
+       "p": "Pre-war houses turned cafes and vintage shops; Hukulou animal cafe has a 3pm photo session.",
+       "h": "Tanimachi Line to Nakazakicho.",
+       "icon": "neko",
+       "sign": {
+        "jp": "中崎町",
+        "kana": "なかざきちょう",
+        "ro": "Nakazakichō"
+       }
+      }
+     ]
+    }
+   ],
+   "rest": {
+    "sit": "Benches on the Tombori River Walk, right below the Glico sign.",
+    "snack": "Fresh strawberries or a fruit cup at Kuromon, or a Rikuro jiggly cheesecake to share.",
+    "play": "Den Den Town, Osaka's anime and game street, 10 min walk from Kuromon: gachapon and retro games.",
+    "near": "Dotonbori"
+   }
+  },
+  {
+   "d": 13,
+   "title": "Nara: Todai-ji + the deer",
+   "note": "A light day. Don't pack it. Back in Dotonbori for the 5–6pm dinner.",
+   "home": "Kintetsu back to Namba, ~40 min. Easy to leave early.",
+   "city": "Nara",
+   "jp": "奈良・東大寺",
+   "status": "decided",
+   "homeBy": "Back for 5–6pm",
+   "carry": [
+    "IC cards ×4 (Suica on the iPhones)",
+    "Coins and some cash",
+    "Phone hotspot on for the kids",
+    "Water",
+    "2 goshuincho + 2 stamp notebooks",
+    "Coins for deer crackers",
+    "Bags zipped (deer nibble paper)"
+   ],
+   "lineVar": "--l-kintetsu",
+   "stops": [
+    {
+     "slot": "Morning",
+     "name": "Nara Park deer",
+     "text": "Buy shika senbei, hold one up, get bowed to. Brief the kids on pushy deer before we arrive.",
+     "map": "Nara Park",
+     "verify": false,
+     "icon": "shika",
+     "sign": {
+      "jp": "奈良公園",
+      "kana": "ならこうえん",
+      "ro": "Nara Kōen"
+     },
+     "ride": [
+      "kintetsu",
+      "~40 min",
+      "A-01 → A-28"
+     ],
+     "st": "kintetsunara",
+     "exit": null,
+     "stamp": "eki",
+     "fits": [],
+     "swaps": []
+    },
+    {
+     "slot": "Late morning",
+     "name": "Todai-ji + Great Buddha",
+     "text": "Nandaimon gate, then the ~15 m bronze Buddha. Squeeze through the nostril pillar for luck. Goshuin stop.",
+     "map": "Todai-ji",
+     "verify": false,
+     "icon": "tera",
+     "sign": {
+      "jp": "東大寺",
+      "kana": "とうだいじ",
+      "ro": "Tōdai-ji"
+     },
+     "ride": [
+      null,
+      "Walk",
+      "~20 min from the station"
+     ],
+     "st": null,
+     "exit": null,
+     "stamp": "goshuin",
+     "fits": [
+      "rain"
+     ],
+     "swaps": [
+      {
+       "t": [
+        "rain"
+       ],
+       "n": "Todai-ji only",
+       "m": "Todai-ji Nara",
+       "p": "The Great Buddha Hall is indoors. Skip the lantern walk and head back.",
+       "h": "~20 min walk from Kintetsu-Nara.",
+       "icon": null,
+       "sign": null
+      }
+     ]
+    },
+    {
+     "slot": "Afternoon",
+     "name": "Kasuga Taisha (optional) → mochi",
+     "text": "Stone-lantern forest path, then fast-pounded mochi at Nakatanidou near the station.",
+     "map": "Kasuga Taisha",
+     "verify": true,
+     "icon": "torii",
+     "sign": {
+      "jp": "春日大社",
+      "kana": "かすがたいしゃ",
+      "ro": "Kasuga Taisha"
+     },
+     "ride": [
+      null,
+      "Walk",
+      "20–30 min each way"
+     ],
+     "st": null,
+     "exit": null,
+     "stamp": "goshuin",
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "tired"
+       ],
+       "n": "Skip Kasuga, go straight to mochi",
+       "m": "Nakatanidou Nara",
+       "p": "Kofuku-ji's pagoda is on the way back; look from outside.",
+       "h": "Toward Kintetsu-Nara.",
+       "icon": "onigiri",
+       "sign": {
+        "jp": "中谷堂",
+        "kana": "なかたにどう",
+        "ro": "Nakatanidō"
+       }
+      },
+      {
+       "t": [
+        "bored"
+       ],
+       "n": "Second round of deer",
+       "m": "Nara Park",
+       "p": "Another pack of crackers usually fixes it.",
+       "h": "Anywhere in the park.",
+       "icon": "shika",
+       "sign": {
+        "jp": "鹿せんべい",
+        "kana": "しかせんべい",
+        "ro": "shika senbei · deer crackers"
+       }
+      }
+     ]
+    }
+   ],
+   "rest": {
+    "sit": "Ukimido, the little pavilion on the pond in Nara Park.",
+    "snack": "Kakigori (shaved ice). Nara is a shaved-ice town. Or Nakatanidou mochi.",
+    "play": "Deer crackers, about ¥200 a stack. Then 40 minutes sitting on the Kintetsu train home.",
+    "near": "Nara Park"
+   }
+  },
+  {
+   "d": 14,
+   "title": "Osaka Castle (maybe) → back to Ueno",
+   "note": "Castle grounds first thing, then the Shinkansen to Tokyo and the last night in Ueno.",
+   "home": "Check in at Ueno, early dinner near the house.",
+   "city": "Osaka → Tokyo",
+   "jp": "大阪城・上野",
+   "status": "draft",
+   "homeBy": "Early dinner, Ueno",
+   "carry": [
+    "Shinkansen tickets",
+    "All luggage",
+    "IC cards ×4",
+    "2 goshuincho (shrine by the castle)"
+   ],
+   "lineVar": "--l-midosuji",
+   "stops": [
+    {
+     "slot": "Morning",
+     "name": "Osaka Castle Park",
+     "text": "Keep, museum, sakura. Look for the stone torii on the way up to the hidden shrine and the Hideyoshi statue.",
+     "map": "Osaka Castle",
+     "verify": false,
+     "icon": "shiro",
+     "sign": {
+      "jp": "大阪城",
+      "kana": "おおさかじょう",
+      "ro": "Ōsaka-jō"
+     },
+     "ride": [
+      "tanimachi",
+      "check maps",
+      "→ T-23"
+     ],
+     "st": "tanimachi4",
+     "exit": null,
+     "stamp": "goshuin",
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "tired"
+       ],
+       "n": "Slow morning, pack",
+       "p": "Drop the castle. Coffee, pack, easy train.",
+       "h": "Stay put.",
+       "icon": null,
+       "sign": null
+      },
+      {
+       "t": [
+        "rain"
+       ],
+       "n": "Shinsaibashi-suji",
+       "m": "Shinsaibashi-suji Osaka",
+       "p": "Covered shopping arcade, no climbing.",
+       "h": "North of Ebisu Bridge, walk.",
+       "icon": "kaimono",
+       "sign": {
+        "jp": "心斎橋筋",
+        "kana": "しんさいばしすじ",
+        "ro": "Shinsaibashi-suji"
+       }
+      }
+     ]
+    },
+    {
+     "slot": "Afternoon",
+     "name": "Shinkansen: Shin-Osaka → Tokyo",
+     "text": "About 2.5–3 hours, then ~7 min to Ueno.",
+     "map": "Shin-Osaka Station",
+     "verify": false,
+     "icon": "densha",
+     "sign": {
+      "jp": "新大阪",
+      "kana": "しんおおさか",
+      "ro": "Shin-Ōsaka"
+     },
+     "ride": [
+      "midosuji",
+      "~15 min",
+      "M-20 → M-13"
+     ],
+     "st": "shinosaka",
+     "exit": [
+      "新幹線のりかえ口",
+      "しんかんせんのりかえぐち",
+      "Shinkansen gates"
+     ],
+     "stamp": null,
+     "fits": [],
+     "swaps": []
+    }
+   ],
+   "rest": {
+    "sit": "Benches in Osaka Castle Park under the cherry trees.",
+    "snack": "Soft-serve at JO-TERRACE OSAKA by Osakajokoen Station.",
+    "play": "The view from the top floor of the castle keep. Then the Shinkansen seat for the ride back.",
+    "near": "Osaka Castle"
+   }
+  },
+  {
+   "d": 15,
+   "title": "Fly home, nonstop",
+   "note": "Routing back through Tokyo is the price of skipping a connection from Osaka.",
+   "home": "Home to IAD.",
+   "city": "Travel",
+   "jp": "帰国",
+   "status": "decided",
+   "homeBy": "Home to IAD",
+   "carry": [
+    "Passports ×4",
+    "Skyliner tickets",
+    "Spend down Suica balances",
+    "Stamp books in a carry-on"
+   ],
+   "lineVar": "--l-keisei",
+   "stops": [
+    {
+     "slot": "Morning",
+     "name": "Skyliner to Narita",
+     "text": "Keisei Ueno → Narita, ~41–45 min. Reserve seats. Spend down Suica balances.",
+     "map": "Keisei Ueno Station",
+     "verify": false,
+     "icon": "hikoki",
+     "sign": {
+      "jp": "成田空港",
+      "kana": "なりたくうこう",
+      "ro": "Narita Kūkō"
+     },
+     "ride": [
+      "keisei",
+      "~41–45 min",
+      "KS-01 → NRT"
+     ],
+     "st": "narita",
+     "exit": null,
+     "stamp": null,
+     "fits": [],
+     "swaps": [
+      {
+       "t": [
+        "closed"
+       ],
+       "n": "Flying from Haneda",
+       "m": "Haneda Airport",
+       "p": "Different route; check maps the night before.",
+       "h": "Leave extra time.",
+       "icon": "hikoki",
+       "sign": {
+        "jp": "羽田空港",
+        "kana": "はねだくうこう",
+        "ro": "Haneda Kūkō"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "lines": {
+  "ginza": {
+   "var": "--l-ginza",
+   "shape": "",
+   "jp": "銀座線",
+   "kana": "ぎんざせん",
+   "en": "Ginza"
+  },
+  "hibiya": {
+   "var": "--l-hibiya",
+   "shape": "",
+   "jp": "日比谷線",
+   "kana": "ひびやせん",
+   "en": "Hibiya"
+  },
+  "yamanote": {
+   "var": "--l-yamanote",
+   "shape": "jr",
+   "jp": "山手線",
+   "kana": "やまのてせん",
+   "en": "Yamanote"
+  },
+  "midosuji": {
+   "var": "--l-midosuji",
+   "shape": "",
+   "jp": "御堂筋線",
+   "kana": "みどうすじせん",
+   "en": "Midosuji"
+  },
+  "kintetsu": {
+   "var": "--l-kintetsu",
+   "shape": "sq",
+   "jp": "近鉄",
+   "kana": "きんてつ",
+   "en": "Kintetsu"
+  },
+  "keisei": {
+   "var": "--l-keisei",
+   "shape": "sq",
+   "jp": "京成",
+   "kana": "けいせい",
+   "en": "Keisei Skyliner"
+  },
+  "tanimachi": {
+   "var": "--l-tanimachi",
+   "shape": "",
+   "jp": "谷町線",
+   "kana": "たにまちせん",
+   "en": "Tanimachi"
+  },
+  "shinkansen": {
+   "var": "--l-shinkansen",
+   "shape": "jr",
+   "jp": "新幹線",
+   "kana": "しんかんせん",
+   "en": "Shinkansen"
+  }
+ },
+ "st": {
+  "narita": {
+   "jp": "成田空港",
+   "kana": "なりたくうこう",
+   "ro": "Narita Airport",
+   "b": []
+  },
+  "keiseiueno": {
+   "jp": "京成上野",
+   "kana": "けいせいうえの",
+   "ro": "Keisei Ueno",
+   "b": [
+    [
+     "keisei",
+     "KS",
+     "01"
+    ]
+   ]
+  },
+  "ueno": {
+   "jp": "上野",
+   "kana": "うえの",
+   "ro": "Ueno",
+   "b": [
+    [
+     "ginza",
+     "G",
+     "16"
+    ],
+    [
+     "hibiya",
+     "H",
+     "18"
+    ],
+    [
+     "yamanote",
+     "JY",
+     "05"
+    ]
+   ]
+  },
+  "asakusa": {
+   "jp": "浅草",
+   "kana": "あさくさ",
+   "ro": "Asakusa",
+   "b": [
+    [
+     "ginza",
+     "G",
+     "19"
+    ]
+   ]
+  },
+  "akihabara": {
+   "jp": "秋葉原",
+   "kana": "あきはばら",
+   "ro": "Akihabara",
+   "b": [
+    [
+     "yamanote",
+     "JY",
+     "03"
+    ]
+   ]
+  },
+  "harajuku": {
+   "jp": "原宿",
+   "kana": "はらじゅく",
+   "ro": "Harajuku",
+   "b": [
+    [
+     "yamanote",
+     "JY",
+     "19"
+    ]
+   ]
+  },
+  "omotesando": {
+   "jp": "表参道",
+   "kana": "おもてさんどう",
+   "ro": "Omotesandō",
+   "b": [
+    [
+     "ginza",
+     "G",
+     "02"
+    ]
+   ]
+  },
+  "shibuya": {
+   "jp": "渋谷",
+   "kana": "しぶや",
+   "ro": "Shibuya",
+   "b": [
+    [
+     "ginza",
+     "G",
+     "01"
+    ],
+    [
+     "yamanote",
+     "JY",
+     "20"
+    ]
+   ]
+  },
+  "nippori": {
+   "jp": "日暮里",
+   "kana": "にっぽり",
+   "ro": "Nippori",
+   "b": [
+    [
+     "yamanote",
+     "JY",
+     "07"
+    ]
+   ]
+  },
+  "ikebukuro": {
+   "jp": "池袋",
+   "kana": "いけぶくろ",
+   "ro": "Ikebukuro",
+   "b": [
+    [
+     "yamanote",
+     "JY",
+     "13"
+    ]
+   ]
+  },
+  "tokyo": {
+   "jp": "東京",
+   "kana": "とうきょう",
+   "ro": "Tōkyō",
+   "b": [
+    [
+     "yamanote",
+     "JY",
+     "01"
+    ]
+   ]
+  },
+  "shinosaka": {
+   "jp": "新大阪",
+   "kana": "しんおおさか",
+   "ro": "Shin-Ōsaka",
+   "b": [
+    [
+     "midosuji",
+     "M",
+     "13"
+    ]
+   ]
+  },
+  "namba": {
+   "jp": "なんば",
+   "kana": "",
+   "ro": "Namba",
+   "b": [
+    [
+     "midosuji",
+     "M",
+     "20"
+    ]
+   ]
+  },
+  "minohkayano": {
+   "jp": "箕面萱野",
+   "kana": "みのおかやの",
+   "ro": "Minoh-Kayano",
+   "b": [
+    [
+     "midosuji",
+     "M",
+     ""
+    ]
+   ],
+   "v": true
+  },
+  "kintetsunara": {
+   "jp": "近鉄奈良",
+   "kana": "きんてつなら",
+   "ro": "Kintetsu-Nara",
+   "b": [
+    [
+     "kintetsu",
+     "A",
+     "28"
+    ]
+   ]
+  },
+  "tanimachi4": {
+   "jp": "谷町四丁目",
+   "kana": "たにまちよんちょうめ",
+   "ro": "Tanimachi 4-chōme",
+   "b": [
+    [
+     "tanimachi",
+     "T",
+     "23"
+    ]
+   ],
+   "v": true
+  },
+  "ginza": {
+   "jp": "銀座",
+   "kana": "ぎんざ",
+   "ro": "Ginza",
+   "b": [
+    [
+     "ginza",
+     "G",
+     "09"
+    ]
+   ]
+  }
+ },
+ "goshuin": [
+  [
+   "浅草寺",
+   "せんそうじ",
+   "Sensō-ji",
+   7,
+   "Buy the goshuincho here first",
+   false,
+   false
+  ],
+  [
+   "上野東照宮",
+   "うえのとうしょうぐう",
+   "Ueno Tōshō-gū",
+   7,
+   "In Ueno Park, any spare hour",
+   true,
+   false
+  ],
+  [
+   "明治神宮",
+   "めいじじんぐう",
+   "Meiji Jingū",
+   8,
+   "If the Meiji Shrine swap happens",
+   true,
+   false
+  ],
+  [
+   "根津神社",
+   "ねづじんじゃ",
+   "Nezu Jinja",
+   10,
+   "Morning, walk from home",
+   false,
+   false
+  ],
+  [
+   "勝尾寺",
+   "かつおうじ",
+   "Katsuō-ji",
+   12,
+   "Reception by the main hall",
+   false,
+   true
+  ],
+  [
+   "東大寺",
+   "とうだいじ",
+   "Tōdai-ji",
+   13,
+   "Great Buddha Hall",
+   false,
+   false
+  ],
+  [
+   "春日大社",
+   "かすがたいしゃ",
+   "Kasuga Taisha",
+   13,
+   "Optional, end of the lantern path",
+   true,
+   true
+  ],
+  [
+   "興福寺",
+   "こうふくじ",
+   "Kōfuku-ji",
+   13,
+   "Optional, five-story pagoda",
+   true,
+   false
+  ],
+  [
+   "豊國神社",
+   "ほうこくじんじゃ",
+   "Hōkoku Jinja",
+   14,
+   "Shrine by Osaka Castle",
+   true,
+   true
+  ],
+  [
+   "神田明神",
+   "かんだみょうじん",
+   "Kanda Myōjin",
+   7,
+   "7 min walk from Akihabara; anime-themed charms",
+   true,
+   true
+  ],
+  [
+   "難波八阪神社",
+   "なんばやさかじんじゃ",
+   "Namba Yasaka Jinja",
+   12,
+   "Giant lion-head stage, 12 min walk from Namba",
+   true,
+   true
+  ]
+ ],
+ "eki": [
+  [
+   "上野駅",
+   "うえのえき",
+   "Ueno-eki",
+   6,
+   "Home station",
+   false,
+   false
+  ],
+  [
+   "池袋駅",
+   "いけぶくろえき",
+   "Ikebukuro-eki",
+   10,
+   "",
+   false,
+   false
+  ],
+  [
+   "東京駅",
+   "とうきょうえき",
+   "Tōkyō-eki",
+   11,
+   "Before the Shinkansen",
+   false,
+   false
+  ],
+  [
+   "新大阪駅",
+   "しんおおさかえき",
+   "Shin-Ōsaka-eki",
+   11,
+   "Off the Shinkansen",
+   false,
+   false
+  ],
+  [
+   "大阪難波駅",
+   "おおさかなんばえき",
+   "Ōsaka-Namba-eki",
+   13,
+   "Kintetsu, on the way to Nara",
+   false,
+   false
+  ],
+  [
+   "近鉄奈良駅",
+   "きんてつならえき",
+   "Kintetsu-Nara-eki",
+   13,
+   "",
+   false,
+   false
+  ]
+ ],
+ "gloss": [
+  [
+   "出口",
+   "でぐち",
+   "Exit",
+   "deguchi"
+  ],
+  [
+   "入口",
+   "いりぐち",
+   "Entrance",
+   "iriguchi"
+  ],
+  [
+   "改札",
+   "かいさつ",
+   "Ticket gate",
+   "kaisatsu"
+  ],
+  [
+   "乗り換え",
+   "のりかえ",
+   "Transfer",
+   "norikae"
+  ],
+  [
+   "駅",
+   "えき",
+   "Station",
+   "eki"
+  ],
+  [
+   "お手洗い",
+   "おてあらい",
+   "Toilet",
+   "otearai"
+  ],
+  [
+   "寺",
+   "てら",
+   "Temple",
+   "tera, -ji"
+  ],
+  [
+   "神社",
+   "じんじゃ",
+   "Shrine",
+   "jinja"
+  ]
+ ],
+ "emergency": [
+  [
+   "110",
+   "警察",
+   "けいさつ",
+   "Police",
+   "Free from any phone"
+  ],
+  [
+   "119",
+   "救急・消防",
+   "きゅうきゅう・しょうぼう",
+   "Ambulance / fire",
+   "Free from any phone"
+  ],
+  [
+   "+81-3-3224-5000",
+   "米国大使館",
+   "べいこくたいしかん",
+   "US Embassy Tokyo",
+   "24 hrs; ask for American Citizen Services"
+  ],
+  [
+   "050-3816-2787",
+   "",
+   "",
+   "Japan Visitor Hotline (JNTO)",
+   "24 hrs, English; help with anything"
+  ]
+ ],
+ "lodge": {
+  "ueno": {
+   "title": "Ueno · park side",
+   "jp": "上野",
+   "kana": "うえの",
+   "name": "Shukuka Ueno Rikyu",
+   "status": "Lead listing, not booked",
+   "near": "Ueno Station 上野駅 (JR, Ginza, Hibiya) · Keisei Ueno for the Skyliner",
+   "nights": "Apr 6–10 and Apr 14"
+  },
+  "osaka": {
+   "title": "Dotonbori",
+   "jp": "道頓堀",
+   "kana": "どうとんぼり",
+   "name": "Osaka apartment",
+   "status": "Not booked yet",
+   "near": "Namba なんば (Midosuji M-20) · Osaka-Namba for Kintetsu to Nara",
+   "nights": "Apr 11–13"
+  }
+ },
+ "around": [
+  [
+   "IC cards",
+   "One per person, kids included: Welcome Suica Mobile on the iPhones. Works on trains and buses in Tokyo, Osaka and Nara, but <b>not the Shinkansen</b>. Switching operators can mean tapping out and back in."
+  ],
+  [
+   "Skyliner <span lang=\"ja\">スカイライナー</span>",
+   "Keisei Ueno ↔ Narita, ~41–45 min, no transfers. Reserve seats. Apr 6 and Apr 15."
+  ],
+  [
+   "Shinkansen <span lang=\"ja\">新幹線</span>",
+   "Apr 11 Tokyo → Shin-Osaka, Apr 14 back, ~2.5–3 hrs. Separate tickets, smartEX or JR Pass. Tokyo Station is ~7 min from Ueno."
+  ],
+  [
+   "To Nara <span lang=\"ja\">近鉄</span>",
+   "Kintetsu from Osaka-Namba to Kintetsu-Nara, ~40 min rapid express. IC card works."
+  ],
+  [
+   "To Katsuō-ji <span lang=\"ja\">勝尾寺</span>",
+   "Midosuji Line from Namba to Minoh-Kayano (last stop), then the direct bus, ~20 min. About an hour each way. <span class=\"verify\">verify</span>"
+  ],
+  [
+   "Money",
+   "About ¥150–160 per dollar. Carry 100-yen coins for goshuin, gashapon and small cafes."
+  ]
+ ],
+ "meta": {
+  "version": "2.0",
+  "built": "2026-12-11"
+ },
+ "near": [
+  {
+   "a": "Ueno",
+   "k": "stamp",
+   "n": "Ueno Tōshō-gū",
+   "jp": "上野東照宮",
+   "kana": "うえのとうしょうぐう",
+   "ro": "Ueno Tōshō-gū",
+   "lat": 35.7155,
+   "lng": 139.7712,
+   "in": "A gold-covered shrine to the first shogun, inside Ueno Park, with a path of stone lanterns.",
+   "kids": "Goshuin stamp, and the gold gate looks like a game level.",
+   "h": "Stamps ~9:00–16:30",
+   "v": false,
+   "stamp": "g1",
+   "ic": "torii"
+  },
+  {
+   "a": "Ueno",
+   "k": "stamp",
+   "n": "Ueno Station stamp",
+   "jp": "上野駅",
+   "kana": "うえのえき",
+   "ro": "Ueno-eki",
+   "lat": 35.7138,
+   "lng": 139.777,
+   "in": "The home station. The free station stamp sits near the ticket gates.",
+   "kids": "Free station stamp: ask a station worker 'sutanpu wa doko desu ka?'",
+   "h": "Any time",
+   "v": true,
+   "stamp": "e0",
+   "ic": "densha"
+  },
+  {
+   "a": "Ueno",
+   "k": "food",
+   "n": "Ameyoko market",
+   "jp": "アメ横",
+   "kana": "あめよこ",
+   "ro": "Ameyoko",
+   "lat": 35.7101,
+   "lng": 139.7745,
+   "in": "A noisy street market under the train tracks: fruit on sticks, dried squid, kebabs, cheap sneakers.",
+   "kids": "Street snacks for ¥200–500 and shouting shopkeepers.",
+   "h": "Most stalls ~10:00–19:00",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Ueno",
+   "k": "rest",
+   "n": "Shinobazu Pond + swan boats",
+   "jp": "不忍池",
+   "kana": "しのばずのいけ",
+   "ro": "Shinobazu no Ike",
+   "lat": 35.7127,
+   "lng": 139.7688,
+   "in": "A big lotus pond with benches all round and pedal boats shaped like swans.",
+   "kids": "Pedal a swan boat for 30 minutes.",
+   "h": "Boats ~10:00–17:00, ¥700–1,000",
+   "v": true,
+   "stamp": null,
+   "ic": "kawa"
+  },
+  {
+   "a": "Ueno",
+   "k": "culture",
+   "n": "Tokyo National Museum",
+   "jp": "東京国立博物館",
+   "kana": "とうきょうこくりつはくぶつかん",
+   "ro": "Tōkyō Kokuritsu Hakubutsukan",
+   "lat": 35.7188,
+   "lng": 139.7765,
+   "in": "Japan's biggest museum: real samurai armor, swords and old scrolls.",
+   "kids": "Real katana and samurai helmets, up close.",
+   "h": "~9:30–17:00, closed most Mondays",
+   "v": true,
+   "stamp": null,
+   "ic": "hakubutsukan"
+  },
+  {
+   "a": "Asakusa",
+   "k": "stamp",
+   "n": "Sensō-ji",
+   "jp": "浅草寺",
+   "kana": "せんそうじ",
+   "ro": "Sensō-ji",
+   "lat": 35.7148,
+   "lng": 139.7967,
+   "in": "Tokyo's oldest temple. The stamp office is to the right of the main hall.",
+   "kids": "First goshuin of the trip. Shake a fortune stick (omikuji) for ¥100.",
+   "h": "Stamps ~8:00–16:00",
+   "v": false,
+   "stamp": "g0",
+   "ic": "chochin"
+  },
+  {
+   "a": "Asakusa",
+   "k": "food",
+   "n": "Nakamise-dori",
+   "jp": "仲見世通り",
+   "kana": "なかみせどおり",
+   "ro": "Nakamise-dōri",
+   "lat": 35.7125,
+   "lng": 139.7965,
+   "in": "A 250 m street of snack and souvenir stalls leading to the temple.",
+   "kids": "Ningyo-yaki (little cakes shaped like pagodas), toy ninja swords and fans.",
+   "h": "~9:00–19:00",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Asakusa",
+   "k": "food",
+   "n": "Kagetsudo giant melon bread",
+   "jp": "浅草 花月堂",
+   "kana": "かげつどう",
+   "ro": "Kagetsudō",
+   "lat": 35.7145,
+   "lng": 139.7955,
+   "in": "A bakery near the temple known for huge, warm melon-pan, some with ice cream inside.",
+   "kids": "Melon bread the size of your face.",
+   "h": "~10:00–17:00",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Asakusa",
+   "k": "play",
+   "n": "Hanayashiki amusement park",
+   "jp": "花やしき",
+   "kana": "はなやしき",
+   "ro": "Hanayashiki",
+   "lat": 35.7155,
+   "lng": 139.7944,
+   "in": "Japan's oldest amusement park (1853): small, retro rides squeezed between buildings.",
+   "kids": "A rickety old roller coaster that weaves past houses.",
+   "h": "~10:00–18:00",
+   "v": true,
+   "stamp": null,
+   "ic": "gemu"
+  },
+  {
+   "a": "Asakusa",
+   "k": "ninja",
+   "n": "Samurai Ninja Museum Tokyo",
+   "jp": "サムライ忍者ミュージアム",
+   "kana": "",
+   "ro": "Samurai Ninja Museum",
+   "lat": 35.7125,
+   "lng": 139.7908,
+   "in": "English tours of samurai and ninja gear. Add-ons: try on armor, throw shuriken, use a blowgun.",
+   "kids": "Throw real-ish shuriken. Kid ticket about ¥2,700; experiences ¥6,000+.",
+   "h": "~9:00–18:00, book ahead",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Akihabara",
+   "k": "stamp",
+   "n": "Kanda Myōjin",
+   "jp": "神田明神",
+   "kana": "かんだみょうじん",
+   "ro": "Kanda Myōjin",
+   "lat": 35.702,
+   "lng": 139.7678,
+   "in": "A 1,300-year-old shrine that's also Akihabara's shrine: anime-art prayer plaques and charms.",
+   "kids": "Goshuin, plus prayer plaques with anime characters drawn on them.",
+   "h": "Stamps ~9:00–16:00",
+   "v": true,
+   "stamp": "g9",
+   "ic": "torii"
+  },
+  {
+   "a": "Akihabara",
+   "k": "anime",
+   "n": "Radio Kaikan",
+   "jp": "秋葉原ラジオ会館",
+   "kana": "らじおかいかん",
+   "ro": "Radio Kaikan",
+   "lat": 35.6984,
+   "lng": 139.7712,
+   "in": "Ten floors of figures, trading cards and model kits, with a wall of capsule-toy machines.",
+   "kids": "Gachapon wall: bring 100-yen coins.",
+   "h": "~11:00–20:00",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Akihabara",
+   "k": "anime",
+   "n": "Super Potato",
+   "jp": "スーパーポテト",
+   "kana": "",
+   "ro": "Super Potato",
+   "lat": 35.7004,
+   "lng": 139.7707,
+   "in": "Three floors of retro games (Famicom, Game Boy) and a tiny arcade on top with old machines.",
+   "kids": "Play 1980s arcade games for ¥100.",
+   "h": "~11:00–20:00",
+   "v": true,
+   "stamp": null,
+   "ic": "gemu"
+  },
+  {
+   "a": "Akihabara",
+   "k": "anime",
+   "n": "Mandarake Complex",
+   "jp": "まんだらけコンプレックス",
+   "kana": "",
+   "ro": "Mandarake",
+   "lat": 35.7012,
+   "lng": 139.7713,
+   "in": "Eight floors of secondhand manga, anime figures and cels. Cramped, black building.",
+   "kids": "Cheap used manga and rare figures. Upper floors are for adults; stay on the lower ones.",
+   "h": "~12:00–20:00",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Akihabara",
+   "k": "play",
+   "n": "Akihabara Gachapon Kaikan",
+   "jp": "秋葉原ガチャポン会館",
+   "kana": "がちゃぽんかいかん",
+   "ro": "Gachapon Kaikan",
+   "lat": 35.7008,
+   "lng": 139.7711,
+   "in": "A small shop that is nothing but capsule-toy machines, hundreds of them.",
+   "kids": "Every machine is a surprise: ¥200–500 a turn.",
+   "h": "~11:00–20:00",
+   "v": true,
+   "stamp": null,
+   "ic": "gemu"
+  },
+  {
+   "a": "Akihabara",
+   "k": "play",
+   "n": "Taito Station Akihabara",
+   "jp": "タイトーステーション",
+   "kana": "",
+   "ro": "Taito Station",
+   "lat": 35.6997,
+   "lng": 139.7711,
+   "in": "A multi-floor arcade: claw machines, rhythm games, photo booths.",
+   "kids": "Claw machines and drumming games.",
+   "h": "~10:00–23:30",
+   "v": true,
+   "stamp": null,
+   "ic": "gemu"
+  },
+  {
+   "a": "Yanaka",
+   "k": "stamp",
+   "n": "Nezu Shrine",
+   "jp": "根津神社",
+   "kana": "ねづじんじゃ",
+   "ro": "Nezu Jinja",
+   "lat": 35.7202,
+   "lng": 139.7605,
+   "in": "An old shrine with a tunnel of small red torii gates and a koi pond.",
+   "kids": "Goshuin, and running through the red gate tunnel.",
+   "h": "Stamps ~9:00–16:30",
+   "v": false,
+   "stamp": "g3",
+   "ic": "torii"
+  },
+  {
+   "a": "Yanaka",
+   "k": "food",
+   "n": "Yanaka Ginza",
+   "jp": "谷中銀座",
+   "kana": "やなかぎんざ",
+   "ro": "Yanaka Ginza",
+   "lat": 35.7275,
+   "lng": 139.766,
+   "in": "A 1950s-style shopping street: butchers frying croquettes, cat-shaped sweets, tiny shops.",
+   "kids": "Hot menchi-katsu (croquette) and cat-tail donuts.",
+   "h": "Shops ~10:00–18:00",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Yanaka",
+   "k": "rest",
+   "n": "Yuyake Dandan steps",
+   "jp": "夕やけだんだん",
+   "kana": "ゆうやけだんだん",
+   "ro": "Yūyake Dandan",
+   "lat": 35.7277,
+   "lng": 139.7678,
+   "in": "Wide stone steps above Yanaka Ginza where locals sit and street cats nap.",
+   "kids": "Cat spotting from the steps.",
+   "h": "Any time",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Ikebukuro",
+   "k": "stamp",
+   "n": "Ikebukuro Station stamp",
+   "jp": "池袋駅",
+   "kana": "いけぶくろえき",
+   "ro": "Ikebukuro-eki",
+   "lat": 35.7295,
+   "lng": 139.7109,
+   "in": "Huge station. The free station stamp is near the JR ticket gates.",
+   "kids": "Free station stamp.",
+   "h": "Any time",
+   "v": true,
+   "stamp": "e1",
+   "ic": "densha"
+  },
+  {
+   "a": "Ikebukuro",
+   "k": "anime",
+   "n": "Animate Ikebukuro",
+   "jp": "アニメイト池袋本店",
+   "kana": "あにめいと",
+   "ro": "Animate",
+   "lat": 35.7316,
+   "lng": 139.7162,
+   "in": "The world's largest anime store: new manga, figures, keychains, floor after floor.",
+   "kids": "New merch for every show they like. Ask staff for 'English manga?'",
+   "h": "~10:00–21:00",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Ikebukuro",
+   "k": "anime",
+   "n": "Pokémon Center Mega Tokyo",
+   "jp": "ポケモンセンター メガトウキョー",
+   "kana": "",
+   "ro": "Pokémon Center",
+   "lat": 35.7287,
+   "lng": 139.7183,
+   "in": "The big Pokémon store on the 2nd floor of Sunshine City's Alpa mall.",
+   "kids": "Plush, cards and a huge Mega Charizard statue.",
+   "h": "~10:00–20:00, may have a line",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Ikebukuro",
+   "k": "play",
+   "n": "Namja Town",
+   "jp": "ナンジャタウン",
+   "kana": "なんじゃたうん",
+   "ro": "Namja Town",
+   "lat": 35.7295,
+   "lng": 139.7197,
+   "in": "An indoor theme park in Sunshine City with spooky attractions, a gyoza food court and desserts.",
+   "kids": "Gyoza Stadium and haunted-house games. Good rain plan.",
+   "h": "~10:00–21:00",
+   "v": true,
+   "stamp": null,
+   "ic": "gemu"
+  },
+  {
+   "a": "Ikebukuro",
+   "k": "play",
+   "n": "Gashapon Department Store",
+   "jp": "ガシャポンのデパート",
+   "kana": "",
+   "ro": "Gashapon no Depāto",
+   "lat": 35.7287,
+   "lng": 139.7185,
+   "in": "Thousands of capsule-toy machines in one room, in Sunshine City.",
+   "kids": "The biggest capsule-toy room in Japan. Bring 100-yen coins.",
+   "h": "~10:00–20:00",
+   "v": true,
+   "stamp": null,
+   "ic": "gemu"
+  },
+  {
+   "a": "Harajuku",
+   "k": "stamp",
+   "n": "Meiji Jingū",
+   "jp": "明治神宮",
+   "kana": "めいじじんぐう",
+   "ro": "Meiji Jingū",
+   "lat": 35.6764,
+   "lng": 139.6993,
+   "in": "A big, calm shrine in a forest, 1 minute from Harajuku Station. Huge wooden torii.",
+   "kids": "Goshuin, and a wall of sake barrels on the walk in.",
+   "h": "Stamps ~9:00–16:00",
+   "v": true,
+   "stamp": "g2",
+   "ic": "torii"
+  },
+  {
+   "a": "Harajuku",
+   "k": "food",
+   "n": "Takeshita Street",
+   "jp": "竹下通り",
+   "kana": "たけしたどおり",
+   "ro": "Takeshita-dōri",
+   "lat": 35.6715,
+   "lng": 139.7035,
+   "in": "A packed, narrow street of crepes, rainbow cotton candy and kawaii shops.",
+   "kids": "Crepes stuffed with cake and ice cream.",
+   "h": "Best before ~11:00",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Harajuku",
+   "k": "anime",
+   "n": "Kiddy Land",
+   "jp": "キデイランド原宿店",
+   "kana": "きでいらんど",
+   "ro": "Kiddy Land",
+   "lat": 35.6689,
+   "lng": 139.7076,
+   "in": "Five floors of character toys: Ghibli, Pokémon, Snoopy, Sanrio.",
+   "kids": "A floor for each favorite character.",
+   "h": "~11:00–21:00",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Harajuku",
+   "k": "rest",
+   "n": "Omohara Forest rooftop",
+   "jp": "オモハラの森",
+   "kana": "おもはらのもり",
+   "ro": "Omohara no Mori",
+   "lat": 35.6684,
+   "lng": 139.7056,
+   "in": "A free rooftop terrace with trees and seats on top of Tokyu Plaza Omotesando.",
+   "kids": "Sit above the crowds. Starbucks is right there.",
+   "h": "~8:30–22:00",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Ginza",
+   "k": "culture",
+   "n": "Kabukiza Theatre",
+   "jp": "歌舞伎座",
+   "kana": "かぶきざ",
+   "ro": "Kabuki-za",
+   "lat": 35.6694,
+   "lng": 139.7678,
+   "in": "Tokyo's main kabuki theatre. Single-act seats on the 4th floor, about an hour, English earphone guide.",
+   "kids": "Painted faces, stage fights and actors flying across the stage.",
+   "h": "Matinee and evening programs; check the April schedule",
+   "v": true,
+   "stamp": null,
+   "ic": "chochin"
+  },
+  {
+   "a": "Ginza",
+   "k": "rest",
+   "n": "Kabukiza rooftop garden",
+   "jp": "歌舞伎座 屋上庭園",
+   "kana": "おくじょうていえん",
+   "ro": "Okujō teien",
+   "lat": 35.6694,
+   "lng": 139.7678,
+   "in": "A free garden on the 5th floor of the Kabukiza tower, looking onto the theatre roof.",
+   "kids": "Quiet seats and a little stone path.",
+   "h": "~10:00–17:30",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Shibuya",
+   "k": "anime",
+   "n": "Shibuya PARCO 6F",
+   "jp": "渋谷パルコ",
+   "kana": "しぶやぱるこ",
+   "ro": "Shibuya PARCO",
+   "lat": 35.662,
+   "lng": 139.6988,
+   "in": "One floor with Nintendo TOKYO, the Pokémon Center, Jump Shop and the Capcom Store.",
+   "kids": "Try new Switch games, then Pokémon and One Piece merch.",
+   "h": "~10:00–21:00",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Shibuya",
+   "k": "anime",
+   "n": "Mugiwara Store (Magnet)",
+   "jp": "麦わらストア",
+   "kana": "むぎわらすとあ",
+   "ro": "Mugiwara Store",
+   "lat": 35.6594,
+   "lng": 139.7012,
+   "in": "The official One Piece shop, in Magnet by Shibuya 109. Free rooftop view of the crossing upstairs.",
+   "kids": "One Piece everything.",
+   "h": "~10:00–21:00",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Shibuya",
+   "k": "rest",
+   "n": "Miyashita Park rooftop",
+   "jp": "宮下公園",
+   "kana": "みやしたこうえん",
+   "ro": "Miyashita Kōen",
+   "lat": 35.662,
+   "lng": 139.7022,
+   "in": "A park built on top of a shopping mall: lawn, benches, food stalls below.",
+   "kids": "Lie on the grass above the traffic.",
+   "h": "~8:00–23:00",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Shibuya",
+   "k": "food",
+   "n": "Shibuya Yokocho",
+   "jp": "渋谷横丁",
+   "kana": "しぶやよこちょう",
+   "ro": "Shibuya Yokochō",
+   "lat": 35.6618,
+   "lng": 139.7026,
+   "in": "A long row of small food stalls from all over Japan, under Miyashita Park.",
+   "kids": "Gyoza, okonomiyaki and noodles in one place.",
+   "h": "~11:00–late",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Tokyo Station",
+   "k": "stamp",
+   "n": "Tokyo Station stamp",
+   "jp": "東京駅",
+   "kana": "とうきょうえき",
+   "ro": "Tōkyō-eki",
+   "lat": 35.6812,
+   "lng": 139.7671,
+   "in": "The red-brick station. Station stamps are near the JR ticket gates.",
+   "kids": "Free station stamp before the Shinkansen.",
+   "h": "Any time",
+   "v": true,
+   "stamp": "e2",
+   "ic": "densha"
+  },
+  {
+   "a": "Tokyo Station",
+   "k": "anime",
+   "n": "Tokyo Character Street",
+   "jp": "東京キャラクターストリート",
+   "kana": "",
+   "ro": "Character Street",
+   "lat": 35.68,
+   "lng": 139.769,
+   "in": "A basement street of about 30 character shops: Pokémon, Jump, Ghibli, Ultraman.",
+   "kids": "Last-minute merch before the train.",
+   "h": "~10:00–20:30",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Shin-Osaka",
+   "k": "stamp",
+   "n": "Shin-Osaka Station stamp",
+   "jp": "新大阪駅",
+   "kana": "しんおおさかえき",
+   "ro": "Shin-Ōsaka-eki",
+   "lat": 34.7334,
+   "lng": 135.5002,
+   "in": "The Shinkansen station in Osaka. Station stamps are near the Shinkansen gates.",
+   "kids": "Free station stamp the moment you get off the train.",
+   "h": "Any time",
+   "v": true,
+   "stamp": "e3",
+   "ic": "densha"
+  },
+  {
+   "a": "Dotonbori",
+   "k": "stamp",
+   "n": "Namba Yasaka Jinja",
+   "jp": "難波八阪神社",
+   "kana": "なんばやさかじんじゃ",
+   "ro": "Namba Yasaka Jinja",
+   "lat": 34.6611,
+   "lng": 135.4973,
+   "in": "A small shrine with a giant lion head as its stage: the mouth is 6 m wide.",
+   "kids": "Goshuin, and a lion head big enough to swallow the family.",
+   "h": "Stamps ~9:00–17:00",
+   "v": true,
+   "stamp": "g10",
+   "ic": "torii"
+  },
+  {
+   "a": "Dotonbori",
+   "k": "stamp",
+   "n": "Osaka-Namba Station stamp",
+   "jp": "大阪難波駅",
+   "kana": "おおさかなんばえき",
+   "ro": "Ōsaka-Namba-eki",
+   "lat": 34.666,
+   "lng": 135.5017,
+   "in": "The Kintetsu station for Nara. Look for the stamp near the Kintetsu gates.",
+   "kids": "Free station stamp on the way to Nara.",
+   "h": "Any time",
+   "v": true,
+   "stamp": "e4",
+   "ic": "densha"
+  },
+  {
+   "a": "Dotonbori",
+   "k": "food",
+   "n": "Dotonbori canal snacks",
+   "jp": "道頓堀",
+   "kana": "どうとんぼり",
+   "ro": "Dōtonbori",
+   "lat": 34.6687,
+   "lng": 135.5013,
+   "in": "The neon canal: giant moving crabs and octopus signs over takoyaki and kushikatsu stands.",
+   "kids": "Takoyaki (octopus balls) made in front of you.",
+   "h": "Busiest 8–10pm",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Dotonbori",
+   "k": "rest",
+   "n": "Tombori River Walk",
+   "jp": "とんぼりリバーウォーク",
+   "kana": "",
+   "ro": "Tombori River Walk",
+   "lat": 34.6688,
+   "lng": 135.502,
+   "in": "A boardwalk along the canal under the Glico sign, with benches and the river cruise dock.",
+   "kids": "20-minute canal boat ride.",
+   "h": "Cruise ~11:00–21:00",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Dotonbori",
+   "k": "culture",
+   "n": "Hōzenji Yokochō",
+   "jp": "法善寺横丁",
+   "kana": "ほうぜんじよこちょう",
+   "ro": "Hōzenji Yokochō",
+   "lat": 34.6681,
+   "lng": 135.5027,
+   "in": "A tiny stone alley with lanterns and a moss-covered statue you splash water on for a wish.",
+   "kids": "Splash the moss statue and make a wish.",
+   "h": "Any time",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Dotonbori",
+   "k": "food",
+   "n": "Rikuro's cheesecake",
+   "jp": "りくろーおじさんの店",
+   "kana": "りくろーおじさん",
+   "ro": "Rikurō Ojisan",
+   "lat": 34.6662,
+   "lng": 135.502,
+   "in": "A bakery known for jiggly, fluffy cheesecake, baked fresh all day. A bell rings when a new batch comes out.",
+   "kids": "Watch the cheesecake wobble.",
+   "h": "~9:00–20:00",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Dotonbori",
+   "k": "ninja",
+   "n": "Ninja Experience Cafe",
+   "jp": "忍者体験カフェ",
+   "kana": "にんじゃたいけん",
+   "ro": "Ninja Taiken Cafe",
+   "lat": 34.6683,
+   "lng": 135.503,
+   "in": "A 4th-floor ninja dojo and café near Dotonbori: costumes, shuriken, blowgun, sword moves.",
+   "kids": "Full ninja training in costume. About ¥7,000 a person; book ahead.",
+   "h": "Book ahead",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Dotonbori",
+   "k": "anime",
+   "n": "Pokémon Center Osaka DX",
+   "jp": "ポケモンセンターオーサカDX",
+   "kana": "",
+   "ro": "Pokémon Center Osaka DX",
+   "lat": 34.6747,
+   "lng": 135.5008,
+   "in": "Pokémon's big Osaka store and café on the 9th floor of Shinsaibashi PARCO.",
+   "kids": "Osaka-only Pokémon merch.",
+   "h": "~10:00–20:00",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Dotonbori",
+   "k": "food",
+   "n": "Kuromon Market",
+   "jp": "黒門市場",
+   "kana": "くろもんいちば",
+   "ro": "Kuromon Ichiba",
+   "lat": 34.6654,
+   "lng": 135.5065,
+   "in": "A covered market of 150+ stalls: grilled scallops, wagyu skewers, fruit cups, tuna.",
+   "kids": "Wagyu on a stick and giant strawberries.",
+   "h": "Late morning to ~17:00",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Dotonbori",
+   "k": "anime",
+   "n": "Den Den Town",
+   "jp": "でんでんタウン",
+   "kana": "でんでんたうん",
+   "ro": "Den Den Town",
+   "lat": 34.66,
+   "lng": 135.5058,
+   "in": "Osaka's anime and game street: figure shops, retro games, maid cafés, capsule toys.",
+   "kids": "Osaka's Akihabara, 10 min walk from Kuromon.",
+   "h": "Shops ~11:00–20:00",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Osaka Castle",
+   "k": "stamp",
+   "n": "Hōkoku Jinja",
+   "jp": "豊國神社",
+   "kana": "ほうこくじんじゃ",
+   "ro": "Hōkoku Jinja",
+   "lat": 34.6838,
+   "lng": 135.5256,
+   "in": "A shrine inside Osaka Castle Park with a bronze statue of Hideyoshi, who built the castle.",
+   "kids": "Goshuin, with a gold gourd charm.",
+   "h": "Stamps ~9:00–16:30",
+   "v": true,
+   "stamp": "g8",
+   "ic": "torii"
+  },
+  {
+   "a": "Osaka Castle",
+   "k": "culture",
+   "n": "Osaka Castle keep",
+   "jp": "大阪城天守閣",
+   "kana": "おおさかじょうてんしゅかく",
+   "ro": "Ōsaka-jō Tenshukaku",
+   "lat": 34.6873,
+   "lng": 135.5262,
+   "in": "The castle tower: 8 floors of samurai history inside, open-air lookout on top.",
+   "kids": "Samurai armor and the view from the top.",
+   "h": "~9:00–17:00",
+   "v": true,
+   "stamp": null,
+   "ic": "shiro"
+  },
+  {
+   "a": "Osaka Castle",
+   "k": "food",
+   "n": "JO-TERRACE OSAKA",
+   "jp": "ジョーテラス",
+   "kana": "",
+   "ro": "JO-TERRACE",
+   "lat": 34.6847,
+   "lng": 135.532,
+   "in": "A low row of cafés and food shops by Osakajokoen Station, with outdoor seats.",
+   "kids": "Soft-serve and a sit-down before the castle walk.",
+   "h": "~10:00–21:00",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Katsuo-ji",
+   "k": "stamp",
+   "n": "Katsuō-ji",
+   "jp": "勝尾寺",
+   "kana": "かつおうじ",
+   "ro": "Katsuō-ji",
+   "lat": 34.8641,
+   "lng": 135.4919,
+   "in": "The daruma temple: thousands of little daruma dolls on every wall, step and rock.",
+   "kids": "Six-stamp daruma rally card plus a goshuin.",
+   "h": "~8:00–16:30",
+   "v": true,
+   "stamp": "g4",
+   "ic": "daruma"
+  },
+  {
+   "a": "Nara Park",
+   "k": "stamp",
+   "n": "Kintetsu-Nara Station stamp",
+   "jp": "近鉄奈良駅",
+   "kana": "きんてつならえき",
+   "ro": "Kintetsu-Nara-eki",
+   "lat": 34.6845,
+   "lng": 135.8282,
+   "in": "The Nara station. Station stamp near the gates.",
+   "kids": "Free station stamp.",
+   "h": "Any time",
+   "v": true,
+   "stamp": "e5",
+   "ic": "densha"
+  },
+  {
+   "a": "Nara Park",
+   "k": "stamp",
+   "n": "Tōdai-ji",
+   "jp": "東大寺",
+   "kana": "とうだいじ",
+   "ro": "Tōdai-ji",
+   "lat": 34.6889,
+   "lng": 135.8398,
+   "in": "A giant wooden hall holding a 15 m bronze Buddha. A pillar at the back has a hole the size of the Buddha's nostril.",
+   "kids": "Squeeze through the nostril hole for luck. Goshuin too.",
+   "h": "~7:30–17:30",
+   "v": false,
+   "stamp": "g5",
+   "ic": "tera"
+  },
+  {
+   "a": "Nara Park",
+   "k": "stamp",
+   "n": "Kasuga Taisha",
+   "jp": "春日大社",
+   "kana": "かすがたいしゃ",
+   "ro": "Kasuga Taisha",
+   "lat": 34.6813,
+   "lng": 135.8484,
+   "in": "A red shrine at the end of a forest path lined with 2,000 stone lanterns.",
+   "kids": "Deer-shaped fortune slips.",
+   "h": "~9:00–16:00",
+   "v": true,
+   "stamp": "g6",
+   "ic": "torii"
+  },
+  {
+   "a": "Nara Park",
+   "k": "stamp",
+   "n": "Kōfuku-ji",
+   "jp": "興福寺",
+   "kana": "こうふくじ",
+   "ro": "Kōfuku-ji",
+   "lat": 34.6826,
+   "lng": 135.8327,
+   "in": "A temple with a tall five-story pagoda, right by the station.",
+   "kids": "Goshuin on the way in from the station.",
+   "h": "~9:00–17:00",
+   "v": true,
+   "stamp": "g7",
+   "ic": "tera"
+  },
+  {
+   "a": "Nara Park",
+   "k": "play",
+   "n": "Deer crackers",
+   "jp": "鹿せんべい",
+   "kana": "しかせんべい",
+   "ro": "Shika senbei",
+   "lat": 34.6853,
+   "lng": 135.8433,
+   "in": "Stands all over the park sell crackers for the deer. Deer bow for them, and some push.",
+   "kids": "Bow to a deer and it bows back.",
+   "h": "~¥200 a stack",
+   "v": false,
+   "stamp": null,
+   "ic": "shika"
+  },
+  {
+   "a": "Nara Park",
+   "k": "food",
+   "n": "Nakatanidou mochi",
+   "jp": "中谷堂",
+   "kana": "なかたにどう",
+   "ro": "Nakatanidō",
+   "lat": 34.6815,
+   "lng": 135.8292,
+   "in": "A shop where they pound mochi at high speed with big mallets, with shouting.",
+   "kids": "Watch the super-fast mochi pounding, then eat it warm.",
+   "h": "~10:00–19:00",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Nara Park",
+   "k": "rest",
+   "n": "Ukimido pavilion",
+   "jp": "浮見堂",
+   "kana": "うきみどう",
+   "ro": "Ukimidō",
+   "lat": 34.6801,
+   "lng": 135.8362,
+   "in": "A little wooden pavilion on a pond in Nara Park, reached by a bridge, with shade and seats.",
+   "kids": "Quiet spot, deer wander by.",
+   "h": "Any time",
+   "v": false,
+   "stamp": null,
+   "ic": null
+  },
+  {
+   "a": "Nara Park",
+   "k": "food",
+   "n": "Nara kakigori",
+   "jp": "かき氷",
+   "kana": "かきごおり",
+   "ro": "Kakigōri · shaved ice",
+   "lat": 34.679,
+   "lng": 135.83,
+   "in": "Nara is a shaved-ice town; cafés in the old Naramachi streets serve fluffy kakigori with fruit syrups.",
+   "kids": "Shaved ice piled higher than your head.",
+   "h": "Cafés ~11:00–17:00",
+   "v": true,
+   "stamp": null,
+   "ic": null
+  }
+ ],
+ "areas": [
+  [
+   "Ueno",
+   35.7128,
+   139.7745
+  ],
+  [
+   "Asakusa",
+   35.7125,
+   139.7965
+  ],
+  [
+   "Akihabara",
+   35.6998,
+   139.7714
+  ],
+  [
+   "Yanaka",
+   35.724,
+   139.765
+  ],
+  [
+   "Ikebukuro",
+   35.7295,
+   139.715
+  ],
+  [
+   "Harajuku",
+   35.6705,
+   139.704
+  ],
+  [
+   "Ginza",
+   35.6705,
+   139.766
+  ],
+  [
+   "Shibuya",
+   35.6595,
+   139.7005
+  ],
+  [
+   "Tokyo Station",
+   35.6812,
+   139.7671
+  ],
+  [
+   "Shin-Osaka",
+   34.7334,
+   135.5002
+  ],
+  [
+   "Dotonbori",
+   34.668,
+   135.5015
+  ],
+  [
+   "Osaka Castle",
+   34.686,
+   135.526
+  ],
+  [
+   "Katsuo-ji",
+   34.8641,
+   135.4919
+  ],
+  [
+   "Nara Park",
+   34.6855,
+   135.839
+  ]
+ ],
+ "dayArea": {
+  "5": "Ueno",
+  "6": "Ueno",
+  "7": "Asakusa",
+  "8": "Harajuku",
+  "9": "Shibuya",
+  "10": "Yanaka",
+  "11": "Tokyo Station",
+  "12": "Katsuo-ji",
+  "13": "Nara Park",
+  "14": "Osaka Castle",
+  "15": "Ueno"
+ }
+}

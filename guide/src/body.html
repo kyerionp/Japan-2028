@@ -1,0 +1,80 @@
+<body>
+<svg class="svgdefs" aria-hidden="true">
+  <defs>
+    <radialGradient id="rf"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="rayfade" maskUnits="userSpaceOnUse" x="-120" y="-180" width="440" height="440"><circle cx="136" cy="22" r="175" fill="url(#rf)"/></mask>
+    <filter id="block" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="3"/>
+      <feDisplacementMap in="SourceGraphic" scale="2.6"/>
+    </filter>
+    <symbol id="daruma" viewBox="0 0 100 112">
+      <path d="M50 5C78 5 95 30 95 64C95 94 75 108 50 108C25 108 5 94 5 64C5 30 22 5 50 5Z" fill="var(--sun)" stroke="var(--ink)" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M14 70q0 16 10 28M23 74q1 12 8 21M86 70q0 16-10 28M77 74q-1 12-8 21" fill="none" stroke="var(--card)" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cx="50" cy="48" rx="28" ry="25" fill="var(--card)" stroke="var(--ink)" stroke-width="3"/>
+      <path d="M27 37C32 27 42 27 46 35M73 37C68 27 58 27 54 35" fill="none" stroke="var(--ink)" stroke-width="5.5" stroke-linecap="round"/>
+      <circle cx="39" cy="47" r="7.5" fill="var(--card)" stroke="var(--ink)" stroke-width="3"/>
+      <circle cx="61" cy="47" r="7.5" fill="var(--card)" stroke="var(--ink)" stroke-width="3"/>
+      <path d="M46 56q4 4 8 0" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M34 65c5-6 11-6 16-1c5-5 11-5 16 1" fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round"/>
+      <text x="50" y="99" text-anchor="middle" font-family="Hiragino Mincho ProN, Noto Serif JP, serif" font-weight="800" font-size="24" fill="var(--card)">福</text>
+    </symbol>
+    <symbol id="d-pupil-l" viewBox="0 0 100 112"><circle cx="39" cy="47" r="4.6" fill="var(--ink)"/></symbol>
+    <symbol id="d-pupil-r" viewBox="0 0 100 112"><circle cx="61" cy="47" r="4.6" fill="var(--ink)"/></symbol>
+    <symbol id="d-shut" viewBox="0 0 100 112"><path d="M32 47q7 6 14 0M54 47q7 6 14 0" fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round"/></symbol>
+
+    <!-- line icons, indigo single-ink like the Kamakura stationery -->
+    <symbol id="i-chochin" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h14M17 40h14"/><path d="M15 12c-4 6-4 18 0 24h18c4-6 4-18 0-24z"/><path d="M14 18h20M13 24h22M14 30h20"/><path d="M24 4v4M24 40v4"/></g></symbol>
+    <symbol id="i-torii" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11c8 3 30 3 38 0"/><path d="M9 18h30"/><path d="M14 14v28M34 14v28"/><path d="M24 14v4"/></g></symbol>
+    <symbol id="i-hanami" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 44V26M24 32l-7-6M24 30l6-5"/><circle cx="16" cy="18" r="7"/><circle cx="30" cy="15" r="8"/><circle cx="24" cy="24" r="5"/><path d="M8 44h32"/></g></symbol>
+    <symbol id="i-gemu" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17h28a6 6 0 0 1 6 6l-2 10a5 5 0 0 1-9 2l-3-4H18l-3 4a5 5 0 0 1-9-2L4 23a6 6 0 0 1 6-6z"/><path d="M14 22v6M11 25h6"/><circle cx="33" cy="23" r="1.6"/><circle cx="37" cy="27" r="1.6"/></g></symbol>
+    <symbol id="i-hakubutsukan" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16L24 6l18 10z"/><path d="M10 20v16M18 20v16M30 20v16M38 20v16"/><path d="M6 40h36M8 36h32"/></g></symbol>
+    <symbol id="i-tenbo" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="10" width="20" height="32" rx="2"/><path d="M14 18h20M14 26h20M14 34h20M20 10V6h8v4"/><path d="M6 42h36"/></g></symbol>
+    <symbol id="i-onigiri" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 7c-4 0-17 22-17 28 0 4 3 6 7 6h20c4 0 7-2 7-6 0-6-13-28-17-28z"/><path d="M17 41V30h14v11" /></g></symbol>
+    <symbol id="i-ie" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22L24 8l20 14"/><path d="M10 18v22h28V18"/><path d="M20 40V28h8v12"/></g></symbol>
+    <symbol id="i-kawa" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 30c5-4 9-4 14 0s9 4 14 0 9-4 12-2"/><path d="M4 38c5-4 9-4 14 0s9 4 14 0 9-4 12-2"/><path d="M30 24V8l6 4-6 4"/></g></symbol>
+    <symbol id="i-daruma" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c-10 0-16 8-16 18 0 10 6 18 16 18s16-8 16-18C40 14 34 6 24 6z"/><path d="M15 20c3-6 15-6 18 0 1 6-3 10-9 10s-10-4-9-10z"/><circle cx="20" cy="21" r="1.5"/><circle cx="28" cy="21" r="1.5"/></g></symbol>
+    <symbol id="i-shika" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 20c-4 0-6 4-4 8l7 12h8l7-12c2-4 0-8-4-8z"/><path d="M18 20l-6-12M15 14l-6-2M30 20l6-12M33 14l6-2"/><circle cx="20" cy="27" r="1.4"/><circle cx="28" cy="27" r="1.4"/></g></symbol>
+
+    <!-- tab icons -->
+    <symbol id="t-today" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" fill="currentColor"/></g></symbol>
+    <symbol id="t-days" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></g></symbol>
+    <symbol id="t-stamps" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5" stroke-dasharray="2 2"/></g></symbol>
+    <symbol id="t-stay" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/><path d="M10 20v-5h4v5"/></g></symbol>
+
+    <symbol id="i-hikoki" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26l14-2 10-14h5l-5 14 10-1 4-5h3l-2 8 2 8h-3l-4-5-10-1 5 14h-5L20 28 6 26z"/></g></symbol>
+    <symbol id="i-densha" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8h24a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z"/><path d="M8 22h32M16 30h.01M32 30h.01M14 36l-4 6M34 36l4 6"/></g></symbol>
+    <symbol id="i-kaimono" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 16h30l-2 26H11z"/><path d="M17 20v-6a7 7 0 0 1 14 0v6"/></g></symbol>
+    <symbol id="i-neko" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20l-2-12 10 7c4-1 8-1 12 0l10-7-2 12c2 4 2 10-1 14-3 5-9 7-14 7s-11-2-14-7c-3-4-3-10 1-14z"/><circle cx="18" cy="26" r="1.6"/><circle cx="30" cy="26" r="1.6"/><path d="M22 32l2 2 2-2M10 30h-6M38 30h6"/></g></symbol>
+    <symbol id="i-tera" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c8-2 14-8 20-12 6 4 12 10 20 12"/><path d="M10 20v20M38 20v20M6 40h36M16 26h16v14H16z"/><path d="M24 26v14"/></g></symbol>
+    <symbol id="i-shiro" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14c4 0 7-3 10-7 3 4 6 7 10 7M16 14v8M32 14v8M10 26c5 0 10-4 14-6 4 2 9 6 14 6M12 26v16h24V26M8 42h32"/><path d="M21 42v-7h6v7"/></g></symbol>
+<symbol id="t-near" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></g></symbol>
+<symbol id="i-shuriken" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linejoin="round"><path d="M24 4l5 15 15 5-15 5-5 15-5-15-15-5 15-5z"/><circle cx="24" cy="24" r="3.5"/></g></symbol>
+<symbol id="i-bench" viewBox="0 0 48 48"><g fill="none" stroke="var(--indigo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20h32M8 27h32M6 32h36M11 32v8M37 32v8M12 20v-6M36 20v-6"/></g></symbol>
+<symbol id="t-help" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></g></symbol>
+  </defs>
+</svg>
+<template id="scene-tpl"><svg class="scene" viewBox="0 0 160 130" aria-hidden="true" overflow="visible">
+            <path d="M136 22L326.0 22.0L323.7 51.7ZM136 22L311.5 94.7L298.0 121.3ZM136 22L270.4 156.4L247.7 175.7ZM136 22L208.7 197.5L180.4 206.8ZM136 22L136.0 212.0L106.3 209.7ZM136 22L63.3 197.5L36.7 184.0ZM136 22L1.6 156.4L-17.7 133.7ZM136 22L-39.5 94.7L-48.8 66.4ZM136 22L-54.0 22.0L-51.7 -7.7ZM136 22L-39.5 -50.7L-26.0 -77.3ZM136 22L1.6 -112.4L24.3 -131.7ZM136 22L63.3 -153.5L91.6 -162.8ZM136 22L136.0 -168.0L165.7 -165.7ZM136 22L208.7 -153.5L235.3 -140.0ZM136 22L270.4 -112.4L289.7 -89.7ZM136 22L311.5 -50.7L320.8 -22.4Z" fill="var(--sakura-ray)" mask="url(#rayfade)"/>
+            <g fill="var(--sakura-deep)" opacity=".75"><ellipse cx="22" cy="58" rx="3.4" ry="6" transform="rotate(-30 22 58)"/><ellipse cx="8" cy="94" rx="3.4" ry="6" transform="rotate(20 8 94)"/><ellipse cx="150" cy="70" rx="3.4" ry="6" transform="rotate(40 150 70)"/><ellipse cx="118" cy="8" rx="3.4" ry="6" transform="rotate(-15 118 8)"/><ellipse cx="30" cy="18" rx="3.4" ry="6" transform="rotate(60 30 18)"/></g>
+            <circle cx="136" cy="22" r="13" fill="var(--sun)" stroke="var(--ink)" stroke-width="2"/>
+            <path d="M2 130L62 30Q80 18 98 30L158 130Z" fill="var(--card)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M62 30Q80 18 98 30L108 46L97 41L88 48L80 41L72 48L63 41L52 46Z" fill="var(--card)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M52 46L63 41L72 48L80 41L88 48L97 41L108 46L158 130H2Z" fill="var(--sakura)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+            <g transform="translate(51 63) scale(.6)" style="filter:url(#block)"><g class="mascot-d"><!--DARUMA--></g></g>
+          </svg></template>
+<main id="view" aria-live="polite"><noscript><p style="padding:20px">This guide needs JavaScript turned on.</p></noscript></main>
+<nav class="tabbar app-tabs" aria-label="Sections">
+  <button data-tab="today"><span class="ico"><svg><use href="#t-today"/></svg></span>Today</button>
+  <button data-tab="days"><span class="ico"><svg><use href="#t-days"/></svg></span>Days</button>
+  <button data-tab="stamps"><span class="ico"><svg><use href="#t-stamps"/></svg></span>Stamps</button>
+  <button data-tab="near"><span class="ico"><svg><use href="#t-near"/></svg></span>Near me</button>
+  <button data-tab="help"><span class="ico"><svg><use href="#t-help"/></svg></span>Help</button>
+</nav>
+<div class="driver" id="driver" role="dialog" aria-label="Show to driver">
+  <p class="small muted" style="margin:0">Hold up the phone for the driver. この住所までお願いします。</p>
+  <div class="ja" lang="ja"></div>
+  <p class="en" style="margin:0;font-size:20px;font-weight:700"></p>
+  <button class="btn primary" data-closedriver="1" style="margin-top:auto">Done</button>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<div id="print"></div>
