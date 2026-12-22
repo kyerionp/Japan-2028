@@ -70,7 +70,8 @@ Moved into this GitHub repo: 2026-12-11. Kabuki reversed the same day. Guide 2.0
 - 1.0 stays live and untouched until 2.0 is approved. 2.0 review copy: see `outputs/guidebook-link.md`.
 
 ## Open items
-- [ ] Guide 2.0: Kye to pick how it goes offline (home-screen app on GitHub Pages recommended), then review, then replace 1.0
+- [x] Guide 2.0 offline: home-screen app on GitHub Pages, chosen Dec 19, live Dec 22 (link in `outputs/guidebook-link.md`). Needs the repo to stay public.
+- [ ] Guide 2.0: Kye tests it on his iPhone (GPS, offline), then decide whether it replaces 1.0
 - [ ] Repo is public (found Dec 11). Kye to decide: keep public or switch to private
 - [ ] Ikebukuro: split Pokémon Center and Mugiwara visits between Shibuya (Apr 9) and Ikebukuro (Apr 10); ask the kids which to save for Ikebukuro.
 - [ ] Kabuki (Apr 8): check the April 2028 program, which act starts ~4–5pm, and how single-act tickets are sold that month (online the day before vs same day). Single-act seats still existed as of Sep 2026.
